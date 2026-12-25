@@ -25,7 +25,7 @@ def compile_packs(source, render):
     packs={}
     for n,lang in enumerate(CODES[1:],1):
         ui=catalog('ui',n)
-        video=catalog('video',n)
+        video={**catalog('video',n),**catalog('fields',n)}
         guides=catalog('guides',n)
         notes=catalog('notes',n)
         issues=list(rows('issues'))

@@ -23,7 +23,7 @@
 切换明暗模式|Switch theme|테마 전환|สลับธีม|Đổi giao diện
 已切换推荐范围，CRM 权限不变|Recommendations updated. CRM access is unchanged.|추천만 변경됩니다. CRM 권한은 그대로입니다.|เปลี่ยนคำแนะนำแล้ว สิทธิ์ CRM คงเดิม|Đã đổi gợi ý. Quyền CRM không thay đổi.
 Dino CRM 帮助中心|Dino CRM Help Center|Dino CRM 도움말|ศูนย์ช่วยเหลือ Dino CRM|Trợ giúp Dino CRM
-多语言版 · V3.1|Multilingual · V3.1|다국어 · V3.1|หลายภาษา · V3.1|Đa ngôn ngữ · V3.1
+多语言版 · V3.2|Multilingual · V3.2|다국어 · V3.2|หลายภาษา · V3.2|Đa ngôn ngữ · V3.2
 搜索指南和问题|Search guides and issues|가이드 및 문제 검색|ค้นหาคู่มือและปัญหา|Tìm hướng dẫn và sự cố
 搜索操作、功能或遇到的问题|Search by task or issue|작업 또는 문제 검색|ค้นหางานหรือปัญหา|Tìm tác vụ hoặc sự cố
 搜索|Search|검색|ค้นหา|Tìm

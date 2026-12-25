@@ -1,4 +1,4 @@
-"""Compile the independent Chinese help center with Python 3.9+."""
+"""Compile the independent multilingual help center with Python 3.9+."""
 from pathlib import Path
 import json, re, html, shutil, base64, sys
 ROOT=Path(__file__).resolve().parent
@@ -53,7 +53,7 @@ for d in data['guides'].values():
  assert set(re.findall(r'#g/([A-Z]-\d+)',d['body']))<=ids,d['id']
  assert d['toc'],d['id']
  assert d['body'].count('<table>')==d['body'].count('</table>')
-out=ROOT/('web' if '--web' in sys.argv else 'dist');out.mkdir(exist_ok=True)
+out=ROOT/('web' if '--web' in sys.argv else 'dist' if '--hosted' in sys.argv else 'offline');out.mkdir(exist_ok=True)
 data['movies']={}
 data['posters']={}
 for id,steps in data['demos'].items():
@@ -63,7 +63,9 @@ for id,steps in data['demos'].items():
  data['movies'][id]='data:video/mp4;base64,'+base64.b64encode(f.read_bytes()).decode('ascii')
 from locales import compile_packs
 data['packs']=compile_packs(data,render)
-if '--web' in sys.argv:
+longscenes={r.split('|')[0] for r in read('content/scenes.txt').splitlines() if r}
+data['seconds']={key:(6 if key in longscenes else 4) for key in data['demos']}
+if '--web' in sys.argv or '--hosted' in sys.argv:
  # Load only the current movie on the hosted site. The default build stays portable.
  for locale,pack in [('zh',data),*data['packs'].items()]:
   for key in pack['movies']:

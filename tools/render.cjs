@@ -7,7 +7,8 @@ const dir='src/media/'+(idx?lang+'/':'')
 fs.mkdirSync(dir,{recursive:true})
 if(process.env.TEXT_FONT)GlobalFonts.registerFromPath(process.env.TEXT_FONT,'HelpFont')
 const lines=name=>fs.readFileSync('content/i18n/'+name+'.txt','utf8').trim().split(/\r?\n/).map(r=>r.split('|'))
-const dictionary=new Map(lines('video').map(r=>[r[0],r[idx]])),captions={}
+const scenes=Object.fromEntries(fs.readFileSync('content/scenes.txt','utf8').trim().split(/\r?\n/).map(s=>s.split('|')).map(s=>[s[0],s]))
+const dictionary=new Map([...lines('video'),...lines('fields')].map(r=>[r[0],r[idx]])),captions={}
 if(idx)for(const r of lines('steps'))(captions[r[0]]??=[]).push(r[idx].split(':')[1])
 function tr(t){
  if(!idx||!/[一-龥]/.test(t))return t
@@ -33,10 +34,13 @@ function txt(t,x,y,s=20,col=ink,b=500,a='left',max=1600){
 }
 function btn(t,x,y,w,col=purple,fg=white){box(x,y,w,42,8,col,col===white?line:null,1.5);txt(t,x+w/2,y+20,19,fg,600,'center',w-8)}
 function lbl(t,x,y,w){box(x,y,w,44,7,white,line,1.5);txt(t,x+14,y+22,18,mut,500,'left',w-16)}
+const paintScene=require('./scene.cjs')({c,box,txt,btn,lbl,tr,ink,mut,purple,white,blue,bg,line,light,teal})
 function paint(id,i,t){
  const rows=demos[id],[tab,name,tip]=rows[i],market=id==='M-01',calls=tab==='通话记录',pool=tab==='公海'||tab==='销售中心',follow=!calls&&!pool,model=market?'营销中心':'销售管理',section=market?'渠道管理':'销售中心'
  const toggle=(id==='S-03'&&i===1)||(id==='M-07'&&i===2),dialog=tab==='手动跟进'||tab==='预约日历'
  let target
+ if(scenes[id])target=paintScene(scenes[id],i,t)
+ else{
  box(0,0,1600,960,0,bg)
  box(0,0,215,852,0,'#fbfaff');box(215,0,1385,102,0,white)
  box(0,0,214,72,0,'#faf9fd');box(19,18,36,36,10,purple);txt('D',37,36,24,white,700,'center')
@@ -105,34 +109,49 @@ function paint(id,i,t){
  for(let j=0;j<4;j++){box(342,510+j*65,1144,1,0,line);txt(13+j+':00',365,542+j*65,19,mut)}
  box(550,644,897,59,8,'#d9f6ef');txt('15:00 – 15:30     学员 1',577,675,21,teal,600)
  target=[[0],[333,192,945,74],[334,271,1076,72],[333,356,360,65]][i]}}
+ }
  const [x,y,w,h]=target
- const k=Math.min(1,t/1.9);const f=k*k*(3-2*k)
+ const k=Math.min(1,t/(scenes[id]?1.1:1.9));const f=k*k*(3-2*k)
  const cx=485+(x+w*.72-485)*f,cy=196+(y+h*.73-196)*f
  box(x,y,w,h,10,'#ffb3000c','#ee8500',5)
  c.save();c.translate(cx,cy)
  if(t>2&&t<2.8){c.save();c.globalAlpha=1-(t-2)/.8;c.beginPath();c.arc(0,0,15+(t-2)*60,0,7);c.strokeStyle='#ff8e00';c.lineWidth=6;c.stroke();c.restore()}
  c.beginPath();[[0,0],[4,42],[15,32],[25,50],[33,45],[23,28],[38,27]].forEach(([u,v],j)=>j?c.lineTo(u,v):c.moveTo(u,v));c.closePath();c.fillStyle=ink;c.fill();c.strokeStyle='#fff';c.lineWidth=3;c.lineJoin='round';c.stroke();c.restore()
  box(0,852,1600,108,0,'#103a38');txt((i+1)+' / '+rows.length,39,894,31,'#80e6c6',700)
- txt(idx?captions[id][i]:tip,151,894,30,white,600,'left',1140);txt('全页示意 · 虚构数据',1560,895,20,'#b1dace',500,'right',245)
- const wid=1520/rows.length;rows.forEach((_,j)=>{box(40+j*wid,941,wid-10,6,3,'#436963');if(i>=j)box(40+j*wid,941,(wid-10)*(i>j?1:t/4),6,3,'#80e6c6')})
+ const caption=idx?captions[id][i]:tip
+ if(scenes[id]){
+   c.font='600 24px '+(idx?'HelpFont, Arial':'Ping')
+   const tokens=[...new Intl.Segmenter(lang,{granularity:'word'}).segment(caption)].map(v=>v.segment)
+   const parts=['']
+   for(const q of tokens){
+     if(c.measureText(parts.at(-1)+q).width>1095)parts.push('')
+     parts[parts.length-1]+=q
+   }
+   if(parts.length>2)throw Error(id+' caption length '+caption)
+   parts.forEach((s,j)=>txt(s.trim(),144,parts.length===1?896:880+34*j,24,white,600,'left',1110))
+ }else txt(caption,151,894,30,white,600,'left',1140);
+ txt('全页示意 · 虚构数据',1560,895,20,'#b1dace',500,'right',245)
+ const wid=1520/rows.length;rows.forEach((_,j)=>{box(40+j*wid,941,wid-10,6,3,'#436963');if(i>=j)box(40+j*wid,941,(wid-10)*(i>j?1:t/(scenes[id]?6:4)),6,3,'#80e6c6')})
 }
 async function generate(id){
- const enc=spawn(ffmpeg,['-y','-loglevel','error','-f','rawvideo','-pixel_format','rgba','-video_size','1600x960','-framerate','15','-i','-','-pix_fmt','yuv420p','-preset','veryfast','-threads','3','-c:v','libx264','-crf','17','-movflags','+faststart',dir+id+'.mp4'],{stdio:['pipe','ignore','inherit']})
+ const enc=spawn(ffmpeg,['-y','-loglevel','error','-f','rawvideo','-pixel_format','rgba','-video_size','1600x960','-framerate',scenes[id]?'10':'15','-i','-','-pix_fmt','yuv420p','-preset','veryfast','-threads','3','-c:v','libx264','-crf',scenes[id]?'20':'17','-movflags','+faststart',dir+id+'.mp4'],{stdio:['pipe','ignore','inherit']})
  let finish=new Promise((r,j)=>enc.on('error',j).on('exit',code=>code===0?r():j(new Error('ffmpeg: '+code))))
- for(let i=0;i<demos[id].length;i++)for(let n=0;n<60;n++){paint(id,i,n/15);if(!enc.stdin.write(Buffer.from(cv.data())))await new Promise(r=>enc.stdin.once('drain',r))}
+ for(let i=0;i<demos[id].length;i++)for(let n=0;n<60;n++){paint(id,i,n/(scenes[id]?10:15));if(!enc.stdin.write(Buffer.from(cv.data())))await new Promise(r=>enc.stdin.once('drain',r))}
  enc.stdin.end();await finish;console.log(id,'ok')
 }
 async function go(){
  const chosen=process.argv.slice(2)
  for(const id of chosen.length?chosen:Object.keys(demos)){
+   if(process.env.SKIP_RENDERED&&fs.existsSync(dir+id+'.jpg'))continue
    if(!Object.hasOwn(demos,id)) throw Error('Unknown demo')
    for(let i=0;i<demos[id].length;i++){
-     paint(id,i,3)
+     if(scenes[id])for(const moment of [0.5,1.9,3.5,5.8])paint(id,i,moment)
+     paint(id,i,scenes[id]?4.4:3)
      if(process.env.SAMPLE_DIR) fs.writeFileSync(process.env.SAMPLE_DIR+'/'+lang+'-'+id+'-'+i+'.jpg',cv.toBuffer('image/jpeg',86))
    }
    if(process.env.CHECK_ONLY)continue
    await generate(id)
-   require('child_process').execFileSync(ffmpeg,['-v','error','-y','-ss','2.9','-i',dir+id+'.mp4','-frames:v','1','-vf','scale=720:-2','-q:v','3',dir+id+'.jpg'])
+   require('child_process').execFileSync(ffmpeg,['-v','error','-y','-ss',['S-04','M-10','S-16'].includes(id)?'16.4':['M-11','S-13','M-13','U-03','O-02','A-01','M-03'].includes(id)?(id==='M-11'?'10.5':'16.4'):'2.9','-i',dir+id+'.mp4','-frames:v','1','-vf','scale=720:-2','-q:v','3',dir+id+'.jpg'])
  }
 }
 go().catch(e=>{console.error(e);process.exitCode=1})

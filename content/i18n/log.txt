@@ -1,5 +1,6 @@
-0|Five languages;Guides, diagnostics and full-page demos follow the language selector.|5개 언어 지원;언어를 바꾸면 가이드, 문제 해결과 시연이 함께 바뀝니다.|รองรับ 5 ภาษา;คู่มือ การแก้ปัญหา และวิดีโอเปลี่ยนตามภาษาที่เลือก|Hỗ trợ 5 ngôn ngữ;Hướng dẫn, xử lý lỗi và video đổi theo ngôn ngữ.
-1|Chinese preview;Guides, demos, diagnostics and local learning progress.|중국어 미리보기;가이드, 시연, 문제 해결과 학습 진도를 제공합니다.|รุ่นตัวอย่างภาษาจีน;คู่มือ วิดีโอ การแก้ปัญหาและความคืบหน้าในเครื่อง|Bản xem trước tiếng Trung;Hướng dẫn, video, xử lý lỗi và tiến độ cục bộ.
-2|Appointment calendar filters;S-10|예약 달력 필터;S-10|ตัวกรองปฏิทินนัด;S-10|Bộ lọc lịch hẹn;S-10
-3|Return permissions;S-04|반환 권한;S-04|สิทธิ์คืนกองกลาง;S-04|Quyền trả về kho;S-04
-4|Lark Minutes access;Eligible new recordings can be shared by link within the organization only.|Lark Minutes 권한;조건을 충족한 새 녹화는 조직 내부에서만 링크로 볼 수 있습니다.|สิทธิ์ Lark Minutes;ดูวิดีโอใหม่ที่เข้าเกณฑ์ผ่านลิงก์ได้เฉพาะภายในองค์กร|Quyền Lark Minutes;Bản ghi mới đủ điều kiện chỉ xem được bằng link trong tổ chức.
+0|42 tasks across six modules;Filter by module or role. Each task includes a video in the selected language.|6개 모듈의 작업 42개;모듈과 역할로 시연을 찾고 선택한 언어로 재생할 수 있습니다.|42 งานใน 6 โมดูล;เลือกตามโมดูลหรือบทบาทและดูวิดีโอตามภาษาที่เลือก|42 tác vụ thuộc 6 phân hệ;Lọc theo phân hệ hoặc vai trò. Video theo ngôn ngữ đã chọn.
+1|Five languages;Guides, diagnostics and full-page demos follow the language selector.|5개 언어 지원;언어를 바꾸면 가이드, 문제 해결과 시연이 함께 바뀝니다.|รองรับ 5 ภาษา;คู่มือ การแก้ปัญหา และวิดีโอเปลี่ยนตามภาษาที่เลือก|Hỗ trợ 5 ngôn ngữ;Hướng dẫn, xử lý lỗi và video đổi theo ngôn ngữ.
+2|Chinese preview;Guides, demos, diagnostics and local learning progress.|중국어 미리보기;가이드, 시연, 문제 해결과 학습 진도를 제공합니다.|รุ่นตัวอย่างภาษาจีน;คู่มือ วิดีโอ การแก้ปัญหาและความคืบหน้าในเครื่อง|Bản xem trước tiếng Trung;Hướng dẫn, video, xử lý lỗi và tiến độ cục bộ.
+3|Appointment calendar filters;S-10|예약 달력 필터;S-10|ตัวกรองปฏิทินนัด;S-10|Bộ lọc lịch hẹn;S-10
+4|Return permissions;S-04|반환 권한;S-04|สิทธิ์คืนกองกลาง;S-04|Quyền trả về kho;S-04
+5|Lark Minutes access;Eligible new recordings can be shared by link within the organization only.|Lark Minutes 권한;조건을 충족한 새 녹화는 조직 내부에서만 링크로 볼 수 있습니다.|สิทธิ์ Lark Minutes;ดูวิดีโอใหม่ที่เข้าเกณฑ์ผ่านลิงก์ได้เฉพาะภายในองค์กร|Quyền Lark Minutes;Bản ghi mới đủ điều kiện chỉ xem được bằng link trong tổ chức.

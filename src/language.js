@@ -24,14 +24,14 @@ function categoryTerm(word){
 }
 function changeLanguage(next){
  if(!validLanguage(next)||next===lang)return
- const v=$('video'),time=v?.currentTime,rate=v?.playbackRate,playing=v&&!v.paused,scroll=window.scrollY
+ const v=$('video'),time=Number(v?.dataset.position??v?.currentTime??0),rate=v?.playbackRate,playing=v&&!v.paused,scroll=window.scrollY
  const filter=$('#filter')?.value, draft=$('#q')?.value, shelf=$('[data-show].chosen')?.dataset.show
  v?.pause()
  lang=next
  try{localStorage.setItem('dino-language',lang)}catch{}
  const url=new URL(location.href)
  url.searchParams.set('lang',lang)
- if(/^#(list|help)\//.test(url.hash)){
+ if(/^#(list|help|demo)\//.test(url.hash)){
    const [page,category]=url.hash.split('/')
    try{url.hash=page+'/'+categoryTerm(decodeURIComponent(category))}catch{}
  }
@@ -49,6 +49,7 @@ function changeLanguage(next){
    $('#speed').textContent=rate+'×'
    const resume=()=>{
      if(!movie.isConnected)return
+     movie.playbackRate=rate
      movie.currentTime=Math.min(time,movie.duration||time)
      if(playing)movie.play().catch(()=>{})
    }

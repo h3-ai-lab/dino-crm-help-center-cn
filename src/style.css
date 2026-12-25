@@ -65,3 +65,9 @@ html:not(:lang(zh)) .tile small{white-space:normal}
  .foot{gap:4px}
 }
 @media(max-width:365px){.top .tools #role{max-width:68px}.top .tools{gap:6px}.top .langpick svg:first-child{display:none}}
+@media(max-width:440px){
+ html:not(:lang(zh)) .wrap.top nav{gap:7px;justify-content:space-between}
+ html:lang(en) .wrap.top nav a{font-size:12px}
+ html:lang(vi) .wrap.top nav a{font-size:12px}
+ .filmtext b{overflow-wrap:anywhere}
+}
