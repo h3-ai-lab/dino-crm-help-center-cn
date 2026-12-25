@@ -40,7 +40,7 @@ function caseLink(d,q){
  for(const [key,pairs] of Object.entries(DB.decisions)){
   pairs.forEach(([label,tip],index)=>{
    const title=norm(label),body=norm(tip),reason=norm(tip.split(/[。.？]/)[0])
-   const score=title===n?8:key==='action'&&reason.endsWith(n)?7:title.includes(n)?6:reason.includes(n)?5:body.includes(n)?3:0
+   const score=title===n?8:key==='action'&&reason.split('→').at(-1)===n?7:title.includes(n)?6:reason.includes(n)?5:body.includes(n)?3:0
    if(score)hits.push({score,link:'/'+key+'-'+index})
   })
  }
