@@ -15,3 +15,53 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system
 .sky{width:48%}.film{position:relative;background:#f9f9fa;overflow:hidden;aspect-ratio:5/3}.film img{display:block;width:100%;height:auto}.film span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;border:2px solid white;background:#006956e8;color:white;width:48px;height:48px;border-radius:50%}.moviecard:hover{border-color:var(--tea)}.filmtext{padding:16px 20px}.filmtext small{margin-top:5px}
 @media(max-width:700px){.sky{width:226px}.top nav{gap:0;justify-content:space-between;overflow:visible}.top nav a{font-size:14px}.top nav a:first-child{display:none}.brand{font-size:17px}.tools{gap:10px}.tools label{font-size:14px}.heroIn{padding-inline:16px}.hero h1{font-size:27px}.tile{padding:14px}.row,.mod{padding:13px}.hero #search input::placeholder{font-size:13px}nav .active{font-weight:700}}
 @media(max-width:365px){.top nav a{font-size:13px}.tools{gap:6px}.brand{font-size:16px}.brand span{width:28px;height:28px}.tile small{font-size:12px;gap:2px}.tile small svg{display:none}.tools label>svg:first-child{display:none}.mod{padding:10px}.mod b{font-size:14px}.hot{gap:6px}.heroIn{padding-inline:13px}.hero #search input::placeholder{font-size:12px}}
+
+/* Compact control for the five languages in the CRM switcher. */
+.tools .langpick{display:flex;align-items:center;position:relative;gap:5px;cursor:pointer;padding:5px 18px 5px 0;white-space:nowrap;font-weight:600}
+.langpick select{position:absolute;inset:0;opacity:0;width:100%;height:100%}
+.langpick:focus-within{outline:2px solid var(--tea);outline-offset:3px;border-radius:5px}
+.tools{gap:14px}.tools #role{max-width:133px;text-overflow:ellipsis}
+nav a{white-space:nowrap}.tools,.brand{flex-shrink:0}
+html:not(:lang(zh)) .brand b{display:none}
+html:not(:lang(zh)) .wrap.top nav{gap:18px}
+.title{gap:12px;flex-wrap:wrap}.spread,.foot,.articletools{flex-wrap:wrap}
+.hero h1{overflow-wrap:anywhere}
+.chapters button{min-width:0;overflow-wrap:anywhere}
+.row>div,.problem>span,.tile,.mod,.path{min-width:0;overflow-wrap:anywhere}
+html:lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}
+html:lang(th) body{line-height:1.8}
+html:not(:lang(zh)) .trail span{flex:1;text-align:center;white-space:normal}
+html:not(:lang(zh)) .mod{flex-wrap:wrap;gap:8px}
+html:not(:lang(zh)) .tile small{white-space:normal}
+@media(max-width:1230px){
+ .wrap.top{flex-wrap:wrap;padding-top:10px;gap:4px}
+ .wrap.top nav{order:3;width:100%;overflow-x:auto;gap:24px;scrollbar-width:none}
+ nav a{padding:9px 0}
+}
+@media(max-width:700px){
+ .top .tools{gap:10px}.top .tools label{font-size:13px}
+ .top .tools #role{max-width:100px}
+ .tools label:not(.langpick)>svg:first-child{display:none}
+ .top .tools .langpick{padding-right:0;gap:4px}
+ .top .langpick svg:last-child{display:none}
+ html:not(:lang(zh)) .wrap.top nav{gap:16px;justify-content:space-between;overflow-x:auto}
+ .hero .hot{gap:6px 12px}
+ .heroIn{padding-bottom:124px}
+ .tile small{font-size:12px}
+ html:not(:lang(zh)) .articletools{gap:8px 14px}
+ html:not(:lang(zh)) .articletools button{font-size:13px}
+ .page .trail{font-size:12px}
+ .title a{font-size:14px}
+}
+@media(max-width:440px){
+ .top .tools{gap:8px}.top .tools #role{max-width:84px}
+ .wrap.top .brand{font-size:16px}
+ .wrap.top .brand span{width:28px;height:28px}
+ .top .tools .langpick{font-size:13px}
+ .tools .langpick svg:first-child{width:15px}
+ html:not(:lang(zh)) .top nav a{font-size:13px}
+ .page .hero h1{font-size:24px}
+ .fallback{flex-wrap:wrap}.trail{flex-wrap:wrap}
+ .foot{gap:4px}
+}
+@media(max-width:365px){.top .tools #role{max-width:68px}.top .tools{gap:6px}.top .langpick svg:first-child{display:none}}

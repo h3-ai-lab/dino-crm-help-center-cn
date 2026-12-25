@@ -53,7 +53,7 @@ for d in data['guides'].values():
  assert set(re.findall(r'#g/([A-Z]-\d+)',d['body']))<=ids,d['id']
  assert d['toc'],d['id']
  assert d['body'].count('<table>')==d['body'].count('</table>')
-out=ROOT/'dist';out.mkdir(exist_ok=True)
+out=ROOT/('web' if '--web' in sys.argv else 'dist');out.mkdir(exist_ok=True)
 data['movies']={}
 data['posters']={}
 for id,steps in data['demos'].items():
@@ -61,8 +61,19 @@ for id,steps in data['demos'].items():
  assert f.stat().st_size>1000 and all(len(s)==3 for s in steps)
  data['posters'][id]='data:image/jpeg;base64,'+base64.b64encode(f.with_suffix('.jpg').read_bytes()).decode('ascii')
  data['movies'][id]='data:video/mp4;base64,'+base64.b64encode(f.read_bytes()).decode('ascii')
-template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/app.js'))
+from locales import compile_packs
+data['packs']=compile_packs(data,render)
+if '--web' in sys.argv:
+ # Load only the current movie on the hosted site. The default build stays portable.
+ for locale,pack in [('zh',data),*data['packs'].items()]:
+  for key in pack['movies']:
+   for field,ext in [('movies','mp4'),('posters','jpg')]:
+    path=Path('media')/(locale if locale!='zh' else '')/(key+'.'+ext)
+    (out/path).parent.mkdir(exist_ok=True,parents=True)
+    shutil.copyfile(ROOT/'src'/path,out/path)
+    pack[field][key]=path.as_posix()
+template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/app.js'))
 data['license']=read('src/LUCIDE-LICENSE.txt')
 (out/'index.tmp').write_text(template.replace('__DATA__',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')),encoding='utf8')
 (out/'index.tmp').replace(out/'index.html')
-print('Guides',len(ids),'issues',len(data['issues']),'demos',len(data['movies']),'paths',len(data['paths']))
+print('Languages',len(data['packs'])+1,'Guides',len(ids),'issues',len(data['issues']),'demos',len(data['movies']),'paths',len(data['paths']))

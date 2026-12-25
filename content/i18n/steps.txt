@@ -1,0 +1,29 @@
+S-01|Pool:Open Sales center and select Pool.|공용 풀:영업 센터에서 공용 풀을 엽니다.|กองกลาง:เปิดศูนย์การขาย แล้วเลือกกองกลาง|Kho chung:Mở Trung tâm bán hàng và chọn Kho chung.
+S-01|Search:Enter the user ID, select Search and check the name.|조회:사용자 ID로 조회하고 이름을 확인합니다.|ค้นหา:กรอก ID ผู้ใช้ กดค้นหา แล้วตรวจสอบชื่อ|Tìm kiếm:Nhập ID người dùng, chọn Tìm và kiểm tra tên.
+S-01|Claim:Check the student, then find Claim on the far right.|가져오기:학생을 확인하고 오른쪽 끝의 가져오기를 찾습니다.|รับรายชื่อ:ตรวจสอบนักเรียน แล้วหาปุ่มรับด้านขวาสุดของแถว|Nhận khách:Kiểm tra học viên và tìm nút Nhận ở cuối hàng.
+S-01|Owner:Look up the same ID in My follow-ups and check Current CC.|담당자:내 후속 관리에서 같은 ID를 조회하고 현재 CC를 확인합니다.|ผู้ดูแล:ค้นหา ID เดิมในงานติดตามของฉัน แล้วตรวจสอบ CC ปัจจุบัน|Phụ trách:Tìm lại ID trong Tôi theo dõi và kiểm tra CC hiện tại.
+S-02|Queue:Choose a queue in My follow-ups.|대기열:내 후속 관리에서 작업에 맞는 대기열을 선택합니다.|คิว:เลือกคิวที่ต้องการในงานติดตามของฉัน|Hàng đợi:Chọn hàng đợi trong Tôi theo dõi.
+S-02|Dial:Check the user ID and current CC, then find Dial.|전화:사용자 ID와 현재 CC를 확인하고 전화 버튼을 찾습니다.|โทร:ตรวจสอบ ID ผู้ใช้และ CC ปัจจุบัน แล้วหาปุ่มโทร|Gọi:Kiểm tra ID và CC hiện tại, rồi tìm nút Gọi.
+S-02|Call log:After the call, open Call log.|통화 기록:통화가 끝나면 통화 기록을 엽니다.|ประวัติการโทร:หลังวางสาย ให้เปิดประวัติการโทร|Lịch sử gọi:Sau khi kết thúc, mở Lịch sử gọi.
+S-02|Result:Match the start time, result and follow-up note.|결과 확인:발신 시간, 통화 결과와 후속 기록을 대조합니다.|ผลการโทร:เทียบเวลาเริ่มโทร ผลการโทร และบันทึกติดตาม|Kết quả:Đối chiếu giờ gọi, kết quả và ghi chú.
+S-03|More:In My follow-ups, open More on the correct row.|더보기:내 후속 관리에서 해당 고객의 더보기를 엽니다.|เพิ่มเติม:เปิดเพิ่มเติมในแถวลูกค้าที่ต้องการติดตาม|Thêm:Trong Tôi theo dõi, mở Thêm ở đúng hàng.
+S-03|Update:Select Update follow-up from the menu.|후속 기록:메뉴에서 후속 기록 수정을 선택합니다.|อัปเดต:เลือกอัปเดตการติดตามจากเมนู|Cập nhật:Chọn Cập nhật theo dõi trong trình đơn.
+S-03|Next action:Choose the required Next action in Manual follow-up.|다음 작업:수동 후속 조치에서 필수 항목인 다음 작업을 선택합니다.|ขั้นตอนถัดไป:เลือกขั้นตอนถัดไปซึ่งเป็นช่องบังคับในแบบฟอร์ม|Bước tiếp theo:Chọn Bước tiếp theo trong biểu mẫu thủ công.
+S-03|Notes:Add notes. Here, Next action is still required before saving.|메모:메모를 입력합니다. 예시에서는 다음 작업을 선택해야 저장할 수 있습니다.|บันทึก:ใส่ผลการพูดคุย ตัวอย่างนี้ยังต้องเลือกขั้นตอนถัดไปก่อนบันทึก|Ghi chú:Nhập ghi chú. Ví dụ này vẫn cần chọn Bước tiếp theo trước khi lưu.
+S-05|Call log:Open Call log in Sales center.|통화 기록:영업 센터에서 통화 기록을 엽니다.|ประวัติการโทร:เปิดประวัติการโทรในศูนย์การขาย|Lịch sử gọi:Vào Trung tâm bán hàng và mở Lịch sử gọi.
+S-05|Find call:Search by user ID, name, login or caller number.|통화 찾기:사용자 ID, 이름, 계정 또는 발신 번호로 검색합니다.|ค้นหาสาย:ค้นหาด้วย ID ผู้ใช้ ชื่อ บัญชี หรือเบอร์ผู้โทร|Tìm cuộc gọi:Tìm theo ID, tên, tài khoản hoặc số gọi đi.
+S-05|Verify:Check start time and result before reviewing audio and transcript.|대조:시간과 결과를 확인한 뒤 녹음과 통화 텍스트를 봅니다.|ตรวจสอบ:ตรวจเวลาและผลการโทรก่อนดูเสียงและบทถอดเสียง|Đối chiếu:Kiểm tra giờ và kết quả trước khi xem ghi âm và bản chép lời.
+S-09|Customer:Check the customer and stage in My follow-ups.|고객:내 후속 관리에서 고객과 현재 단계를 확인합니다.|ลูกค้า:ตรวจสอบลูกค้าและขั้นตอนในงานติดตามของฉัน|Khách hàng:Xem khách hàng và giai đoạn trong Tôi theo dõi.
+S-09|Consultation:Check the CC consultation separately from the app booking.|상담 예약:영업 상담 예약과 앱에서 한 예약을 구분합니다.|นัดปรึกษา:แยกนัดปรึกษาของ CC ออกจากนัดของผู้ใช้ในแอป|Tư vấn:Phân biệt lịch tư vấn của CC với lịch đặt trên ứng dụng.
+S-09|Meeting:Use Create Lark meeting if it appears on this row.|회의:해당 행에 Lark 회의 만들기가 보이면 선택합니다.|การประชุม:ใช้ปุ่มสร้างประชุม Lark หากปรากฏในแถวนี้|Cuộc họp:Chọn Tạo họp Lark nếu nút này hiện trên hàng.
+M-07|Recipient:Verify the user ID and name in My follow-ups.|수신인:내 후속 관리에서 사용자 ID와 이름을 확인합니다.|ผู้รับ:ตรวจสอบ ID และชื่อในงานติดตามของฉัน|Người nhận:Kiểm tra ID và tên trong Tôi theo dõi.
+M-07|More:Open More on this customer’s row.|더보기:고객 행의 더보기를 엽니다.|เพิ่มเติม:เปิดเพิ่มเติมในแถวของลูกค้ารายนี้|Thêm:Mở Thêm trên hàng của khách.
+M-07|Payment link:Find Create personal link in the menu.|결제 링크:개인 결제 링크 만들기를 찾습니다.|ลิงก์ชำระ:หาสร้างลิงก์ชำระเฉพาะรายในเมนู|Link thanh toán:Tìm Tạo link cá nhân trong trình đơn.
+S-10|Calendar:In Sales center, open Calendar at the top right.|예약 달력:영업 센터 오른쪽 위의 예약 달력을 엽니다.|ปฏิทิน:เปิดปฏิทินนัดที่มุมขวาบนของศูนย์การขาย|Lịch hẹn:Mở Lịch hẹn ở góc trên bên phải Trung tâm bán hàng.
+S-10|Scope:Check the business line, then choose yourself, a team or members.|범위:사업 부문을 확인하고 본인, 팀 또는 구성원을 선택합니다.|ขอบเขต:ตรวจสายธุรกิจ แล้วเลือกตัวเอง ทีม หรือสมาชิก|Phạm vi:Kiểm tra mảng kinh doanh rồi chọn bản thân, nhóm hoặc thành viên.
+S-10|Date:Check the date in the browser time zone shown here.|날짜:표시된 브라우저 시간대를 기준으로 날짜를 확인합니다.|วันที่:ตรวจสอบวันที่ตามเขตเวลาเบราว์เซอร์ที่แสดง|Ngày:Kiểm tra ngày theo múi giờ trình duyệt hiển thị.
+S-10|Attendance:Switch between All, On duty and On leave.|근무 상태:전체, 근무, 휴가 중 필요한 항목을 선택합니다.|การทำงาน:สลับระหว่างทั้งหมด ทำงาน และลา|Đi làm:Chuyển giữa Tất cả, Đi làm và Nghỉ.
+M-01|Channels:Open Channels under Marketing.|채널 관리:마케팅에서 채널 관리를 엽니다.|ช่องทาง:เปิดจัดการช่องทางในเมนูการตลาด|Kênh:Mở Kênh trong mục Tiếp thị.
+M-01|Search:Find the channel by name or code. Check its line and type.|검색:이름이나 코드로 검색하고 사업 부문과 유형을 확인합니다.|ค้นหา:ค้นหาด้วยชื่อหรือรหัส ตรวจสายธุรกิจและประเภทช่องทาง|Tìm kiếm:Tìm theo tên hoặc mã, kiểm tra mảng kinh doanh và loại kênh.
+M-01|Code:Compare codes and landing pages for channels with the same name.|채널 코드:이름이 같다면 채널 코드와 랜딩 페이지를 비교합니다.|รหัส:ถ้าชื่อซ้ำ ให้เทียบรหัสช่องทางและหน้าแลนดิ้ง|Mã kênh:So sánh mã và trang đích của các kênh trùng tên.
+M-01|Add channel:Rule out duplicates before using Add channel at the top right.|채널 추가:중복 여부를 확인한 후 오른쪽 위의 채널 추가를 찾습니다.|เพิ่มช่องทาง:ตรวจสอบว่าไม่ซ้ำก่อนใช้เพิ่มช่องทางด้านขวาบน|Thêm kênh:Kiểm tra trùng lặp trước khi dùng Thêm kênh ở góc trên bên phải.

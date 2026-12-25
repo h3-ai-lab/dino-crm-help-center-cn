@@ -1,0 +1,222 @@
+销售管理|Sales|영업 관리|การขาย|Bán hàng
+用户管理|Users|사용자 관리|ผู้ใช้|Người dùng
+订单管理|Orders|주문 관리|คำสั่งซื้อ|Đơn hàng
+营销中心|Marketing|마케팅|การตลาด|Tiếp thị
+系统管理|System|시스템 관리|ระบบ|Hệ thống
+管理看板|Dashboard|대시보드|แดชบอร์ด|Tổng quan
+开始使用|Getting started|시작하기|เริ่มต้น|Bắt đầu
+全部角色|All roles|모든 역할|ทุกบทบาท|Mọi vai trò
+销售专员|Sales rep|영업 담당자|พนักงานขาย|Nhân viên bán hàng
+销售组长|Sales lead|영업 팀장|หัวหน้าทีมขาย|Trưởng nhóm bán hàng
+管理员|Admin|관리자|ผู้ดูแล|Quản trị viên
+超级管理员|Super admin|최고 관리자|ผู้ดูแลระดับสูง|Quản trị viên cấp cao
+当前浏览器只能在本次访问中保留进度|Progress saved for this session only|이번 세션 동안만 저장됩니다|บันทึกได้เฉพาะครั้งนี้|Chỉ lưu trong phiên này
+帮助中心|Help Center|도움말|ศูนย์ช่วยเหลือ|Trợ giúp
+首页|Home|홈|หน้าหลัก|Trang chủ
+操作指南|Guides|가이드|คู่มือ|Hướng dẫn
+演示中心|Demos|시연|วิดีโอ|Video
+问题排查|Troubleshooting|문제 해결|แก้ปัญหา|Xử lý lỗi
+学习中心|Learning|학습|บทเรียน|Học tập
+更新记录|Updates|업데이트|อัปเดต|Cập nhật
+我的记录|My activity|내 기록|บันทึกของฉัน|Hoạt động của tôi
+浏览角色|View by role|역할 선택|เลือกบทบาท|Chọn vai trò
+切换明暗模式|Switch theme|테마 전환|สลับธีม|Đổi giao diện
+已切换推荐范围，CRM 权限不变|Recommendations updated. CRM access is unchanged.|추천만 변경됩니다. CRM 권한은 그대로입니다.|เปลี่ยนคำแนะนำแล้ว สิทธิ์ CRM คงเดิม|Đã đổi gợi ý. Quyền CRM không thay đổi.
+Dino CRM 帮助中心|Dino CRM Help Center|Dino CRM 도움말|ศูนย์ช่วยเหลือ Dino CRM|Trợ giúp Dino CRM
+多语言版 · V3.1|Multilingual · V3.1|다국어 · V3.1|หลายภาษา · V3.1|Đa ngôn ngữ · V3.1
+搜索指南和问题|Search guides and issues|가이드 및 문제 검색|ค้นหาคู่มือและปัญหา|Tìm hướng dẫn và sự cố
+搜索操作、功能或遇到的问题|Search by task or issue|작업 또는 문제 검색|ค้นหางานหรือปัญหา|Tìm tác vụ hoặc sự cố
+搜索|Search|검색|ค้นหา|Tìm
+今天需要什么帮助？|How can we help?|무엇을 도와드릴까요?|ต้องการความช่วยเหลืออะไรบ้าง|Bạn cần trợ giúp gì?
+常用搜索|Popular|인기 검색|ค้นหาบ่อย|Phổ biến
+渠道|Channels|채널|ช่องทาง|Kênh
+成员账号|Member accounts|구성원 계정|บัญชีสมาชิก|Tài khoản thành viên
+支付监控|Payment monitor|결제 모니터링|ติดตามการชำระเงิน|Theo dõi thanh toán
+领取线索|Claim a lead|잠재 고객 가져오기|รับรายชื่อ|Nhận khách
+预约日历|Calendar|예약 달력|ปฏิทินนัด|Lịch hẹn
+支付链接|Payment link|결제 링크|ลิงก์ชำระ|Link thanh toán
+常用操作|Common tasks|자주 하는 작업|งานที่ใช้บ่อย|Tác vụ thường dùng
+全部演示|All demos|전체 시연|วิดีโอทั้งหมด|Tất cả video
+全页示意 ·|Demo ·|시연 ·|วิดีโอ ·|Video ·
+秒|sec|초|วินาที|giây
+遇到问题？|Having trouble?|문제가 있나요?|พบปัญหาใช่ไหม|Bạn gặp khó khăn?
+全部排查|All issues|전체 문제|ปัญหาทั้งหมด|Mọi sự cố
+按模块浏览|Browse by module|모듈별 탐색|เลือกตามหมวด|Theo phân hệ
+全部指南|All guides|전체 가이드|คู่มือทั้งหมด|Mọi hướng dẫn
+篇|guides|편|เรื่อง|bài
+搜索结果|Search results|검색 결과|ผลการค้นหา|Kết quả
+全部|All|전체|ทั้งหมด|Tất cả
+段演示|demos|개|วิดีโอ|video
+篇指南|guides|편|คู่มือ|bài
+没有匹配的指南，请换个关键词或切换到全部角色。|No guides found. Try another term or select All roles.|다른 검색어를 입력하거나 모든 역할을 선택하세요.|ไม่พบคู่มือ ลองคำอื่นหรือเลือกทุกบทบาท|Không tìm thấy bài. Thử từ khác hoặc chọn mọi vai trò.
+步 ·|steps ·|단계 ·|ขั้น ·|bước ·
+秒 · 全页示意|sec · Full view|초 · 전체 화면|วินาที · เต็มหน้า|giây · Toàn trang
+相关排查|Related issues|관련 문제|ปัญหาที่เกี่ยวข้อง|Sự cố liên quan
+全部问题|All issues|전체 문제|ทุกปัญหา|Mọi sự cố
+整理未收录的问题|Report a missing topic|누락된 주제 제보|แจ้งเรื่องที่ยังไม่มี|Báo chủ đề còn thiếu
+/　约|/ ~|/ 약|/ ประมาณ|/ khoảng
+分钟|min|분|นาที|phút
+· Dino CRM 帮助中心|· Dino CRM Help Center|· Dino CRM 도움말|· ศูนย์ช่วยเหลือ Dino CRM|· Trợ giúp Dino CRM
+完成|Completed|완료|เรียนแล้ว|Đã học
+回顾课程|Review|복습|ทบทวน|Ôn lại
+继续学习|Resume|계속 학습|เรียนต่อ|Tiếp tục
+开始学习|Start|시작|เริ่มเรียน|Bắt đầu
+按任务逐篇练习，在指南末尾标记完成。进度保留在此浏览器。|Mark each guide complete as you go. Progress stays in this browser.|각 가이드 끝에서 완료를 표시하세요. 진도는 이 브라우저에 저장됩니다.|กดเรียนจบที่ท้ายคู่มือแต่ละเรื่อง ความคืบหน้าจะเก็บในเบราว์เซอร์นี้|Đánh dấu hoàn tất cuối mỗi bài. Tiến độ được lưu trên trình duyệt này.
+的学习路径| · Learning paths| 학습 과정| · เส้นทางเรียน| · Lộ trình học
+我的收藏与记录|Saved & recent|저장 및 기록|ที่บันทึกและล่าสุด|Đã lưu và gần đây
+已完成|Done|완료|เสร็จแล้ว|Đã xong
+下一篇|Up next|다음|ถัดไป|Kế tiếp
+待学习|To do|미완료|ยังไม่เรียน|Chưa học
+学习下一篇|Next lesson|다음 학습|บทถัดไป|Bài tiếp theo
+已完成本路径|Path complete|과정 완료|เรียนครบแล้ว|Đã hoàn tất
+全部学习路径|All paths|전체 과정|ทุกเส้นทาง|Mọi lộ trình
+区分产品发布、验收进度和本帮助中心的更新。页面操作以测试站核对结果为准。|Release status and help updates. Steps reflect the test site.|배포 상태와 도움말 변경 내역입니다. 절차는 테스트 환경 기준입니다.|สถานะการเปิดใช้และการเปลี่ยนแปลงคู่มือ อิงจากระบบทดสอบ|Trạng thái phát hành và cập nhật hướng dẫn dựa trên môi trường thử nghiệm.
+已确认的规则|Confirmed rules|확인된 정책|กฎที่ยืนยันแล้ว|Quy tắc đã xác nhận
+只保存在当前浏览器。反馈不会自动发送，导出前请确认内容。|Stored in this browser. Review before export. Nothing is sent automatically.|이 브라우저에만 저장됩니다. 자동 전송되지 않으니 내보내기 전에 확인하세요.|เก็บในเบราว์เซอร์นี้เท่านั้น ตรวจสอบก่อนส่งออก ไม่มีการส่งอัตโนมัติ|Chỉ lưu trong trình duyệt này. Kiểm tra trước khi xuất. Không tự động gửi.
+收藏|Save|저장|บันทึก|Lưu
+最近阅读|Recently read|최근 읽음|อ่านล่าสุด|Đọc gần đây
+已学完|Completed|학습 완료|เรียนจบ|Đã học
+本机反馈|Local feedback|내 피드백|ความคิดเห็นในเครื่อง|Phản hồi trên máy
+导出反馈|Export feedback|피드백 내보내기|ส่งออกความคิดเห็น|Xuất phản hồi
+未命中搜索|Unmatched searches|검색 결과 없음|ค้นหาไม่พบ|Tìm không có kết quả
+次 · 反馈与排查记录|· Feedback|건 · 피드백|ครั้ง · ความคิดเห็น|lần · Phản hồi
+条|entries|건|รายการ|mục
+只记录未命中次数，不保存搜索原文或反馈提纲。|Only the count is saved. Search text and report drafts stay unsaved.|횟수만 저장하며 검색어나 초안은 보관하지 않습니다.|เก็บเฉพาะจำนวนครั้ง ไม่เก็บคำค้นหรือร่างรายงาน|Chỉ lưu số lần, không lưu từ khóa hay bản nháp.
+其他问题|Other issue|기타 문제|ปัญหาอื่น|Sự cố khác
+还没有记录。|No activity yet. |기록이 없습니다. |ยังไม่มีบันทึก |Chưa có hoạt động. 
+浏览操作指南|Browse guides|가이드 보기|ดูคู่มือ|Xem hướng dẫn
+课||강||
+已收藏|Saved|저장됨|บันทึกแล้ว|Đã lưu
+复制链接|Copy link|링크 복사|คัดลอกลิงก์|Sao chép link
+打印|Print|인쇄|พิมพ์|In
+这篇内容面向其他角色。请按实际 CRM 授权操作。|For another role. Check your CRM permissions first.|다른 역할용 가이드입니다. CRM 권한을 먼저 확인하세요.|คู่มือนี้สำหรับบทบาทอื่น ตรวจสิทธิ์ CRM ก่อน|Bài này dành cho vai trò khác. Hãy kiểm tra quyền CRM trước.
+核对日期|Checked|확인일|ตรวจสอบเมื่อ|Đã kiểm tra
+负责人确认|Confirmed by owner|담당자 확인|ผู้รับผิดชอบยืนยัน|Người phụ trách xác nhận
+测试站入口及负责人确认|Test site and owner|테스트 환경 및 담당자 확인|ระบบทดสอบและผู้รับผิดชอบ|Trang thử nghiệm và người phụ trách
+测试站页面与入口，未提交业务变更|Test interface reviewed. No changes submitted.|테스트 화면만 확인했으며 변경 사항은 제출하지 않았습니다.|ตรวจหน้าจอทดสอบโดยไม่บันทึกการเปลี่ยนแปลง|Đã xem giao diện thử nghiệm, chưa gửi thay đổi.
+已学完 · 撤销|Done · Undo|완료 · 취소|เรียนจบ · ยกเลิก|Đã học · Hoàn tác
+标记为已学完|Mark complete|학습 완료 표시|ทำเครื่องหมายว่าเรียนจบ|Đánh dấu đã học
+下一课 ·|Next ·|다음 ·|ถัดไป ·|Tiếp ·
+查看学习进度|View progress|진도 보기|ดูความคืบหน้า|Xem tiến độ
+查看学习路径|View paths|학습 과정 보기|ดูเส้นทางเรียน|Xem lộ trình
+这篇有帮助吗？|Was this helpful?|도움이 되었나요?|มีประโยชน์ไหม|Bài này hữu ích không?
+有帮助|Helpful|도움이 됨|มีประโยชน์|Hữu ích
+步骤不符|Steps differ|단계가 다름|ขั้นตอนไม่ตรง|Sai bước
+信息不全|Incomplete|정보 부족|ไม่ครบ|Thiếu thông tin
+相关问题|Related issues|관련 문제|ปัญหาที่เกี่ยวข้อง|Sự cố liên quan
+继续阅读|Keep reading|이어서 읽기|อ่านต่อ|Đọc tiếp
+推荐学习|Suggested path|추천 학습|แนะนำบทเรียน|Lộ trình gợi ý
+最近更新|Latest updates|최근 업데이트|อัปเดตล่าสุด|Mới cập nhật
+全部更新|All updates|전체 보기|ดูทั้งหมด|Xem tất cả
+Dino-帮助反馈.json|Dino-feedback.json|Dino-feedback.json|Dino-feedback.json|Dino-feedback.json
+已记在本机，可从「我的记录」导出|Saved locally. Export from My activity.|내 기록에 저장했습니다. 내보낼 수 있습니다.|บันทึกแล้ว ส่งออกได้ที่บันทึกของฉัน|Đã lưu. Xuất từ Hoạt động của tôi.
+已取消收藏|Removed from saved|저장 취소됨|ยกเลิกบันทึกแล้ว|Đã bỏ lưu
+已收藏到「我的记录」|Saved to My activity|내 기록에 저장됨|เพิ่มในบันทึกแล้ว|Đã lưu vào hoạt động
+已撤销学习标记|Completion undone|완료 취소됨|ยกเลิกเรียนจบแล้ว|Đã bỏ đánh dấu
+已保存学习进度|Progress saved|진도 저장됨|บันทึกความคืบหน้าแล้ว|Đã lưu tiến độ
+从遇到的现象开始，按提示逐项检查。这里不会修改 CRM 数据。|Choose a symptom and follow the checks. CRM data will stay unchanged.|증상을 선택하고 안내를 따르세요. CRM 데이터는 변경되지 않습니다.|เลือกอาการแล้วตรวจทีละขั้น ข้อมูล CRM จะไม่เปลี่ยนแปลง|Chọn tình trạng và làm theo từng bước. Dữ liệu CRM không thay đổi.
+搜索现象，例如「打不了电话」|Describe the issue, e.g. cannot call|예시: 전화가 안 돼요|เช่น โทรไม่ได้|Ví dụ: Không gọi được
+搜索排查问题|Search issues|문제 검색|ค้นหาปัญหา|Tìm sự cố
+没有符合的情况？|No match?|해당 사항이 없나요?|ไม่ตรงกับปัญหาใช่ไหม|Chưa tìm thấy?
+生成一份脱敏反馈提纲，交给负责同事。|Prepare a report without personal data.|개인정보 없이 보고서를 작성하세요.|สร้างรายงานโดยไม่ใส่ข้อมูลส่วนบุคคล|Soạn báo cáo không kèm dữ liệu cá nhân.
+整理问题|Draft report|보고서 작성|ร่างรายงาน|Soạn báo cáo
+匹配的问题|Matching issues|검색된 문제|ผลที่พบ|Sự cố phù hợp
+常见问题|Common issues|자주 묻는 문제|ปัญหาที่พบบ่อย|Sự cố thường gặp
+个场景|cases|건|กรณี|trường hợp
+没有找到相关问题，可使用下方反馈提纲。|No match. Use the report template below.|결과가 없습니다. 아래 양식을 이용하세요.|ไม่พบผลลัพธ์ ใช้แบบรายงานด้านล่าง|Không có kết quả. Dùng mẫu bên dưới.
+是|Yes|예|ใช่|Có
+否|No|아니요|ไม่|Không
+不确定|Not sure|모르겠어요|ไม่แน่ใจ|Chưa rõ
+先核对以下两种情况，再选择符合的一项。|Compare both cases and choose the one that applies.|두 경우를 비교해 해당하는 쪽을 선택하세요.|เทียบทั้งสองกรณีแล้วเลือกข้อที่ตรง|So sánh hai trường hợp và chọn câu phù hợp.
+确认现象|Check|확인|ตรวจสอบ|Kiểm tra
+处理建议|Action|조치|วิธีแก้|Cách xử lý
+核对结果|Result|결과|ผลลัพธ์|Kết quả
+已解决|Resolved|해결됨|แก้ไขแล้ว|Đã giải quyết
+本次结果已记录在当前浏览器。遇到相同情况，可以重新进行排查。|Result saved in this browser. You can repeat these checks any time.|결과를 이 브라우저에 저장했습니다. 언제든 다시 확인할 수 있습니다.|บันทึกผลในเบราว์เซอร์นี้แล้ว ตรวจซ้ำได้เสมอ|Đã lưu trên trình duyệt này. Bạn có thể kiểm tra lại bất cứ lúc nào.
+返回问题排查|Back to issues|문제로 돌아가기|กลับไปหน้าปัญหา|Quay lại sự cố
+重选|Change answer|다시 선택|เลือกใหม่|Chọn lại
+管理员检查|Admin check|관리자 확인|ผู้ดูแลตรวจสอบ|Quản trị viên kiểm tra
+仍有问题时，请联系|Still stuck? Contact |해결되지 않으면 문의하세요 · |หากยังมีปัญหา ติดต่อ |Nếu chưa được, liên hệ 
+待确认|Pending|확인 필요|รอยืนยัน|Chờ xác nhận
+相关规则仍待核实，先查看实际记录。|Rule pending. Check the actual record.|정책 확인 전입니다. 실제 기록을 확인하세요.|กฎยังไม่ยืนยัน ให้ตรวจรายการจริง|Quy tắc chưa xác nhận. Hãy xem bản ghi thực tế.
+仍未解决，整理反馈|Unresolved · Draft report|미해결 · 보고서 작성|ยังไม่สำเร็จ · ร่างรายงาน|Chưa xong · Soạn báo cáo
+对应操作指南|Related guide|관련 가이드|คู่มือที่เกี่ยวข้อง|Hướng dẫn liên quan
+其他相关问题|Similar issues|유사 문제|ปัญหาใกล้เคียง|Sự cố tương tự
+关闭|Close|닫기|ปิด|Đóng
+需要协助核查「|Help needed · |확인 요청 · |ขอให้ช่วยตรวจ · |Cần hỗ trợ · 
+请补充重现步骤|Add steps to reproduce|재현 절차 입력|เพิ่มขั้นตอนที่พบปัญหา|Thêm các bước tái hiện
+【CRM 问题反馈】|[CRM] |[CRM] |[CRM] |[CRM] 
+建议接收人|Send to|수신 대상|ผู้รับ|Người nhận
+对应模块负责人|Module owner|모듈 담당자|ผู้รับผิดชอบโมดูล|Người phụ trách
+角色|Role|역할|บทบาท|Vai trò
+待补充|To fill in|입력 필요|กรอกข้อมูล|Cần điền
+业务线、时间及时区　待补充|Business line, time and zone ___|사업 부문, 시간 및 시간대 ___|สายธุรกิจ เวลา เขตเวลา ___|Mảng kinh doanh, thời gian và múi giờ ___
+所在页面|Page|페이지|หน้า|Trang
+未核对|Unchecked|미확인|ยังไม่ตรวจ|Chưa kiểm tra
+出现的现象　待补充|Symptom ___|증상 ___|อาการ ___|Hiện tượng ___
+排查建议|Suggested check|권장 조치|ข้อแนะนำ|Gợi ý
+已尝试的步骤与结果　待补充|Actions tried and results ___|시도한 작업 및 결과 ___|สิ่งที่ลองและผลลัพธ์ ___|Các bước đã thử và kết quả ___
+错误提示（脱敏）　待补充|Error without personal data ___|개인정보를 제외한 오류 ___|ข้อผิดพลาดที่ปิดบังข้อมูลแล้ว ___|Lỗi đã ẩn dữ liệu cá nhân ___
+问题反馈提纲|Report draft|보고서 초안|ร่างรายงาน|Bản nháp
+请勿填写完整手机号、验证码、链接或支付凭证。内容只供复制，不会自动发送。|Omit phone numbers, codes, links and receipts. Copy only. Nothing is sent.|연락처, 인증번호, 링크, 영수증은 빼 주세요. 복사만 되고 전송되지 않습니다.|อย่าใส่เบอร์โทร รหัสยืนยัน ลิงก์ หรือใบเสร็จ คัดลอกเท่านั้น ไม่มีการส่ง|Bỏ số điện thoại, mã xác nhận, link và biên lai. Chỉ sao chép, không gửi.
+反馈内容|Report text|보고 내용|เนื้อหารายงาน|Nội dung
+复制反馈|Copy report|복사|คัดลอกรายงาน|Sao chép
+待跟进|Follow up|후속 필요|รอติดตาม|Cần theo dõi
+已复制|Copied|복사됨|คัดลอกแล้ว|Đã sao chép
+请手动复制|Copy manually|직접 복사하세요|โปรดคัดลอกเอง|Sao chép thủ công
+待复制内容|Text to copy|복사할 내용|ข้อความที่จะคัดลอก|Nội dung cần sao chép
+全页操作示意|Full-page demo|전체 화면 시연|วิดีโอจำลองเต็มหน้า|Minh họa toàn trang
+虚构数据 · 非实机录屏|Simulated interface · Sample data|모의 화면 · 가상 데이터|หน้าจอจำลอง · ข้อมูลสมมติ|Giao diện mô phỏng · Dữ liệu mẫu
+播放演示|Play demo|시연 재생|เล่นวิดีโอ|Phát video
+播放|Play|재생|เล่น|Phát
+播放进度|Playback position|재생 위치|ตำแหน่งวิดีโอ|Vị trí phát
+切换速度|Change speed|속도 변경|เปลี่ยนความเร็ว|Tốc độ
+全屏|Full screen|전체 화면|เต็มหน้าจอ|Toàn màn hình
+第|Step ||ขั้นที่ |Bước 
+步||단계||
+重新播放|Replay|다시 재생|เล่นอีกครั้ง|Phát lại
+暂停|Pause|일시 정지|หยุดชั่วคราว|Tạm dừng
+当前设备无法播放，请查看下方的操作步骤|Playback unavailable. Read the steps below.|재생할 수 없습니다. 아래 절차를 확인하세요.|เล่นไม่ได้ โปรดอ่านขั้นตอนด้านล่าง|Không phát được. Xem các bước bên dưới.
+语言|Language|언어|ภาษา|Ngôn ngữ
+操作步骤|Steps|진행 순서|ขั้นตอน|Các bước
+外呼与录音|Calls & recordings|통화 및 녹음|โทรและบันทึกเสียง|Gọi và ghi âm
+线索与跟进|Leads & follow-up|고객 및 후속 관리|รายชื่อและติดตาม|Khách và theo dõi
+预约与会议|Bookings & meetings|예약 및 회의|นัดและประชุม|Lịch hẹn và họp
+渠道与投放|Channels & ads|채널 및 광고|ช่องทางและโฆษณา|Kênh và quảng cáo
+权限与数据|Access & data|권한 및 데이터|สิทธิ์และข้อมูล|Quyền và dữ liệu
+用户与订单|Users & orders|사용자 및 주문|ผู้ใช้และคำสั่งซื้อ|Người dùng và đơn
+业务管理员|Business admin|업무 관리자|ผู้ดูแลธุรกิจ|Quản trị nghiệp vụ
+分配负责人|Assignment lead|배정 담당자|ผู้ดูแลจัดสรร|Phụ trách phân bổ
+商品负责人|Product owner|상품 담당자|ผู้ดูแลสินค้า|Phụ trách sản phẩm
+外呼管理员|Call admin|발신 관리자|ผู้ดูแลการโทร|Quản trị cuộc gọi
+外呼负责人|Call lead|발신 담당자|หัวหน้าทีมโทร|Phụ trách gọi đi
+承接团队负责人|Handoff lead|인계 팀장|หัวหน้าทีมรับช่วง|Trưởng nhóm bàn giao
+投放负责人|Ads lead|광고 담당자|ผู้ดูแลโฆษณา|Phụ trách quảng cáo
+拉新负责人|Referral lead|추천 담당자|ผู้ดูแลแนะนำ|Phụ trách giới thiệu
+支付负责人|Payments team|결제 담당자|ทีมชำระเงิน|Nhóm thanh toán
+支付配置负责人|Payment admin|결제 관리자|ผู้ตั้งค่าชำระเงิน|Quản trị thanh toán
+数据负责人|Data team|데이터 담당자|ทีมข้อมูล|Nhóm dữ liệu
+活动负责人|Campaign lead|캠페인 담당자|ผู้ดูแลแคมเปญ|Phụ trách chiến dịch
+渠道管理员|Channel admin|채널 관리자|ผู้ดูแลช่องทาง|Quản trị kênh
+渠道负责人|Channel lead|채널 담당자|หัวหน้าช่องทาง|Phụ trách kênh
+看板负责人|Dashboard owner|대시보드 담당자|ผู้ดูแลแดชบอร์ด|Phụ trách báo cáo
+社媒负责人|Social team|SNS 담당자|ทีมโซเชียล|Nhóm mạng xã hội
+系统管理员|System admin|시스템 관리자|ผู้ดูแลระบบ|Quản trị hệ thống
+营销管理员|Marketing admin|마케팅 관리자|ผู้ดูแลการตลาด|Quản trị tiếp thị
+营销负责人|Marketing lead|마케팅 팀장|หัวหน้าการตลาด|Phụ trách tiếp thị
+营销配置负责人|Marketing setup team|마케팅 설정 담당자|ทีมตั้งค่าการตลาด|Nhóm cấu hình tiếp thị
+落地页负责人|Landing page owner|랜딩 페이지 담당자|ผู้ดูแลหน้าแลนดิ้ง|Phụ trách trang đích
+订单负责人|Order team|주문 담당자|ทีมคำสั่งซื้อ|Nhóm đơn hàng
+预约负责人|Booking team|예약 담당자|ทีมนัดหมาย|Nhóm đặt lịch
+核对范围|Verification scope|확인 범위|ขอบเขตที่ตรวจ|Phạm vi kiểm tra
+已确认|Confirmed|확인됨|ยืนยันแล้ว|Đã xác nhận
+需要授权|Permission required|권한 필요|ต้องมีสิทธิ์|Cần quyền
+已上线|Live|배포됨|เปิดใช้แล้ว|Đã phát hành
+暂缓上线|On hold|배포 보류|เลื่อนเปิดใช้|Tạm hoãn
+完成首次客户跟进|First customer follow-up|첫 고객 응대|ติดตามลูกค้าครั้งแรก|Liên hệ khách lần đầu
+安排今天的咨询|Plan today's consultations|오늘 상담 일정|จัดนัดปรึกษาวันนี้|Xếp lịch tư vấn hôm nay
+核对团队工作与归属|Team performance and ownership|팀 실적과 담당자|ผลงานและเจ้าของงาน|Hiệu suất và phụ trách
+从渠道配置到投放|From channel to launch|채널 설정부터 광고까지|ตั้งค่าช่องทางถึงเผยแพร่|Từ thiết lập kênh đến quảng bá
+复核操作影响范围|Review the impact of changes|작업 영향 범위|ตรวจขอบเขตผลกระทบ|Xem phạm vi tác động
+排查付款和用户权益|Payments and user benefits|결제 및 사용자 혜택|การชำระและสิทธิ์ผู้ใช้|Thanh toán và quyền lợi
+请先核查角色、业务线、筛选范围与记录时间。|Check role, business line, filters and event time.|역할, 사업 부문, 필터와 기록 시각을 확인하세요.|ตรวจบทบาท สายธุรกิจ ตัวกรองและเวลาที่บันทึก|Kiểm tra vai trò, mảng, bộ lọc và thời điểm.
