@@ -24,7 +24,9 @@ main.innerHTML='<section class="hero"><div class="sky">'+$('#art').innerHTML+'</
 showStories(story)
 }
 const norm=t=>(lang==='vi'?t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d'):t).toLowerCase().replace(/怎么|如何|为什么|一个|一条|我的|客户说|[\s，。？、!?「」]/g,'');
-function score(d,q){let n=norm(q),t=norm(d.title+' '+d.id),a=norm(DB.aliases[d.id]||''),b=norm(d.summary+' '+d.practice.slice(0,3).join(' ')+(d.id==='S-03'?Object.values(DB.decisions).flat(2).join(' '):'')+d.body.replace(/<[^>]+>/g,''));if(!n)return 0;if(t.includes(n))return 110;if(a.includes(n))return 100;if(b.includes(n))return 70;if(lang!=='zh'&&!/[一-龥]/.test(n)){
+function score(d,q){let n=norm(q),t=norm(d.title+' '+d.id),a=norm(DB.aliases[d.id]||''),b=norm(d.summary+' '+d.practice.slice(0,3).join(' ')+(d.id==='S-03'?Object.values(DB.decisions).flat(2).join(' '):'')+d.body.replace(/<[^>]+>/g,''));if(!n)return 0;
+ if(d.id==='S-03'&&Object.values(DB.decisions).some(pairs=>pairs.some(([label,tip])=>norm(label)===n||norm(tip.split(/[。.？]/)[0]).split('→').at(-1)===n)))return 125
+ if(t.includes(n))return 110;if(a.includes(n))return 100;if(b.includes(n))return 70;if(lang!=='zh'&&!/[一-龥]/.test(n)){
  const words=q.split(/[\s,?.!]+/).map(norm).filter(k=>k.length>1)
  const weights=words.map(k=>t.includes(k)?8:a.includes(k)?5:b.includes(k)?3:0)
  return weights.filter(Boolean).length>=Math.max(1,Math.ceil(words.length*.5))?Math.min(68,weights.reduce((a,b)=>a+b,0)):0
