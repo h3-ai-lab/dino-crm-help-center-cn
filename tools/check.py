@@ -21,7 +21,7 @@ assert len({p['movies'][k] for p in [data,*packs.values()] for k in p['demos']})
 duration=data["seconds"]
 for locale, data in [('zh',data),*packs.items()]:
     print(locale)
-    assert [len(data[k]) for k in ('guides','issues','paths','movies')]==[47,56,6,42]
+    assert [len(data[k]) for k in ('guides','issues','paths','movies')]==[51,61,6,42]
     folder = Path('src/media') / (locale if locale!='zh' else '')
     assert len(set(row[1] for row in data["issues"])) == len(data["issues"])
     assert all(all(s.strip() for s in row) for row in data["issues"])

@@ -23,7 +23,7 @@
 切换明暗模式|Switch theme|테마 전환|สลับธีม|Đổi giao diện
 已切换推荐范围，CRM 权限不变|Recommendations updated. CRM access is unchanged.|추천만 변경됩니다. CRM 권한은 그대로입니다.|เปลี่ยนคำแนะนำแล้ว สิทธิ์ CRM คงเดิม|Đã đổi gợi ý. Quyền CRM không thay đổi.
 Dino CRM 帮助中心|Dino CRM Help Center|Dino CRM 도움말|ศูนย์ช่วยเหลือ Dino CRM|Trợ giúp Dino CRM
-多语言版 · V3.2|Multilingual · V3.2|다국어 · V3.2|หลายภาษา · V3.2|Đa ngôn ngữ · V3.2
+多语言版 · V3.3|Multilingual · V3.3|다국어 · V3.3|หลายภาษา · V3.3|Đa ngôn ngữ · V3.3
 搜索指南和问题|Search guides and issues|가이드 및 문제 검색|ค้นหาคู่มือและปัญหา|Tìm hướng dẫn và sự cố
 搜索操作、功能或遇到的问题|Search by task or issue|작업 또는 문제 검색|ค้นหางานหรือปัญหา|Tìm tác vụ hoặc sự cố
 搜索|Search|검색|ค้นหา|Tìm
@@ -220,3 +220,14 @@ Dino-帮助反馈.json|Dino-feedback.json|Dino-feedback.json|Dino-feedback.json|
 复核操作影响范围|Review the impact of changes|작업 영향 범위|ตรวจขอบเขตผลกระทบ|Xem phạm vi tác động
 排查付款和用户权益|Payments and user benefits|결제 및 사용자 혜택|การชำระและสิทธิ์ผู้ใช้|Thanh toán và quyền lợi
 请先核查角色、业务线、筛选范围与记录时间。|Check role, business line, filters and event time.|역할, 사업 부문, 필터와 기록 시각을 확인하세요.|ตรวจบทบาท สายธุรกิจ ตัวกรองและเวลาที่บันทึก|Kiểm tra vai trò, mảng, bộ lọc và thời điểm.
+业务场景|Business scenarios|업무 사례|สถานการณ์ธุรกิจ|Tình huống thực tế
+实战示例|Example|실전 예시|ตัวอย่าง|Ví dụ
+如何判断做对了|What to verify|확인할 결과|จุดที่ต้องตรวจ|Kết quả cần kiểm tra
+下一步可看|Related step|이어 보기|ดูต่อ|Xem tiếp
+跟进怎么选|Choosing a follow-up|후속 조치 선택|เลือกวิธีติดตาม|Chọn cách theo dõi
+按客户反馈选操作|Customer feedback|고객 반응|คำตอบลูกค้า|Phản hồi của khách
+读懂当前阶段|Current stage|현재 단계|ขั้นตอนปัจจุบัน|Giai đoạn hiện tại
+判断购买意向|Purchase intent|구매 의향|ความสนใจซื้อ|Ý định mua
+以下为判断建议。「下一步操作」按待外呼样本核对，其他阶段请以实际菜单为准。|Examples for leads awaiting a call. Available actions can vary by stage. These are suggestions.|발신 대기 사례를 바탕으로 한 제안입니다. 단계별 실제 메뉴를 확인하세요.|คำแนะนำอิงตัวอย่างรอโทร ตัวเลือกขึ้นอยู่กับขั้นตอนจริง|Gợi ý dựa trên khách chờ gọi. Tùy chọn thực tế phụ thuộc giai đoạn.
+看操作步骤|Read steps|절차 보기|ดูขั้นตอน|Xem các bước
+看全页示意|Watch demo|시연 보기|ดูตัวอย่าง|Xem video

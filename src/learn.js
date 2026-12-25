@@ -33,7 +33,7 @@ function enrich(d){
  if(path)$('.crumb').innerHTML='<a href="#learn">'+tr('学习中心')+'</a> / <a href="#path/'+i+'">'+path[1]+'</a> / '+(pathIds.indexOf(id)+1)+' '+tr('课')
  $('.crumb').insertAdjacentHTML('afterend','<div class="articletools"><button data-book="'+id+'">'+icon(saved?'BookMarked':'Bookmark',17)+' '+(saved?tr('已收藏'):tr('收藏'))+'</button><button data-share="1">'+icon('Link',17)+' '+tr('复制链接')+'</button><button data-print="1">'+icon('Printer',17)+' '+tr('打印')+'</button></div>')
  if(!fit(d))$('.lead').insertAdjacentHTML('beforebegin','<small>'+tr('这篇内容面向其他角色。请按实际 CRM 授权操作。')+'</small>')
- if(d.toc.length>1)art.querySelector('h2').insertAdjacentHTML('beforebegin','<div class="toc">'+d.toc.map((s,j)=>'<button data-goto="h'+(j+1)+'">'+s+'</button>').join('')+'</div>')
+ if(d.toc.length>1)art.querySelector('#h1').insertAdjacentHTML('beforebegin','<div class="toc">'+d.toc.map((s,j)=>'<button data-goto="h'+(j+1)+'">'+s+'</button>').join('')+'</div>')
  art.insertAdjacentHTML('beforeend','<div class="after"><small>'+tr('核对日期')+'　'+d.updated+'　·　'+(id==='S-07'?tr('负责人确认'):id==='A-02'?tr('测试站入口及负责人确认'):tr('测试站页面与入口，未提交业务变更'))+'</small><div class="choices"><button data-done="'+id+'" class="'+(done?'secondary':'primary')+'">'+icon(done?'CheckCheck':'Check',17)+(done?tr('已学完 · 撤销'):tr('标记为已学完'))+'</button>'+(path?'<a class="secondary" href="'+(next?'#g/'+next+'/'+i:'#path/'+i)+'">'+(next?tr('下一课 ·')+' '+G[next].title:tr('查看学习进度'))+'</a>':'<a class="secondary" href="#learn">'+tr('查看学习路径')+'</a>')+'</div><div class="choices"><b>'+tr('这篇有帮助吗？')+'</b>'+['有帮助','步骤不符','信息不全'].map(t=>'<button class="feedback '+(state.feedback[id]===t?'chosen':'')+'" data-vote="'+t+'">'+tr(t)+'</button>').join('')+'</div></div>')
  $('.slim').insertAdjacentHTML('beforeend',(related.length?'<div class="title"><h2>'+tr('相关问题')+'</h2><a href="#help">'+tr('全部排查')+'</a></div><div class="panel">'+related.map(problemLink).join('')+'</div>':'')+(same.length?'<div class="title"><h2>'+tr('继续阅读')+'</h2></div><div class="panel">'+same.slice(0,3).map(row).join('')+'</div>':''))
 }
@@ -49,7 +49,7 @@ document.addEventListener('click',e=>{
  if(d.print)window.print()
  if(d.show)showMine(d.show)
  if(d.export){
-  const data={version:'3.2',misses:state.noResult||0,feedback:Object.entries(state.feedback).map(([k,v])=>({item:G[k]?.title||issues[Number(k.split('-')[1])]?.[1]||tr('其他问题'),result:tr(v)}))}
+  const data={version:'3.3',misses:state.noResult||0,feedback:Object.entries(state.feedback).map(([k,v])=>({item:G[k]?.title||issues[Number(k.split('-')[1])]?.[1]||tr('其他问题'),result:tr(v)}))}
   let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=tr('Dino-帮助反馈.json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
  }
  if(d.vote){state.feedback[location.hash.split('/')[1]]=d.vote;save();document.querySelectorAll('[data-vote]').forEach(x=>x.classList.toggle('chosen',x===b));toast(tr('已记在本机，可从「我的记录」导出'))}

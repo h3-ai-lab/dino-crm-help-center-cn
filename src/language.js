@@ -26,6 +26,9 @@ function changeLanguage(next){
  if(!validLanguage(next)||next===lang)return
  const v=$('video'),time=Number(v?.dataset.position??v?.currentTime??0),rate=v?.playbackRate,playing=v&&!v.paused,scroll=window.scrollY
  const filter=$('#filter')?.value, draft=$('#q')?.value, shelf=$('[data-show].chosen')?.dataset.show
+ const choice=$('[data-group][aria-pressed="true"]')?.dataset.group
+ const expanded=Array.from(document.querySelectorAll('.decision-set details'),x=>x.open)
+ const anchor=$('video')?.getBoundingClientRect(),inView=anchor&&anchor.bottom>120&&anchor.top<innerHeight
  v?.pause()
  lang=next
  try{localStorage.setItem('dino-language',lang)}catch{}
@@ -40,6 +43,10 @@ function changeLanguage(next){
  G=DB.guides;all=Object.values(G);issues=DB.issues;groups=[...new Set(issues.map(r=>r[0]))]
  roles=makeRoles();modules=makeModules()
  render()
+ if(choice){
+   $('[data-group="'+choice+'"]')?.click()
+   document.querySelectorAll('.decision-set details').forEach((x,i)=>x.open=!!expanded[i])
+ }
  if(filter&&$('#filter')){$('#filter').value=filter;$('#filter').oninput()}
  if(draft&&$('#q'))$('#q').value=draft
  if(shelf)showMine(shelf)
@@ -56,5 +63,5 @@ function changeLanguage(next){
    if(movie.readyState>=1)resume()
    else movie.addEventListener('loadedmetadata',resume,{once:true})
  }
- scrollTo(0,scroll)
+ scrollTo(0,inView&&$('video')?window.scrollY+$('video').getBoundingClientRect().top-anchor.top:scroll)
 }

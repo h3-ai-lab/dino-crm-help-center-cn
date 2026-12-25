@@ -63,6 +63,38 @@ for id,steps in data['demos'].items():
  data['movies'][id]='data:video/mp4;base64,'+base64.b64encode(f.read_bytes()).decode('ascii')
 from locales import compile_packs
 data['packs']=compile_packs(data,render)
+practices=[line.split('|') for line in read('content/practice.txt').splitlines() if line]
+assert {r[0] for r in practices}==ids and len(practices)==len(ids)
+from locales import catalog
+for n,pack in enumerate([data,*data['packs'].values()]):
+ brief=catalog('practice',n) if n else None
+ if brief: assert set(brief)==ids
+ for key,q,tip,check,link in practices:
+  assert link in ids and link!=key
+  page=pack['guides'][key]
+  page['practice']=['',brief[key],'',link] if n else [q,tip,check,link]
+ pack['decisions']={'stage':[],'action':[],'intent':[]}
+ for line in read('content/decisions.txt').splitlines():
+  category,label,advice,*translations=line.split('|')
+  assert len(translations)==4
+  pair=translations[n-1].split('^') if n else [label,advice]
+  assert len(pair)==2 and all(pair)
+  pack['decisions'][category].append(pair)
+ assert [len(a) for a in pack['decisions'].values()]==[10,13,3]
+ pack['stories']=[]
+ for line in read('content/stories.txt').splitlines():
+  links,*translations=line.split('|')
+  links=links.split()
+  fields=translations[n].split('^')
+  assert len(links)==4 and set(links)<=ids and len(translations)==5 and len(fields)==8
+  pack['stories'].append([links,*fields])
+ assert len(pack['stories'])==5
+ if n:
+  assert not re.search('[一-龥]',json.dumps([pack['stories'],pack['decisions'],brief],ensure_ascii=False))
+ for key,guide in pack['guides'].items():
+  extra=' '.join(guide['practice'][:3])
+  if key=='S-03':extra+=' '+ ' '.join(' '.join(x) for arr in pack['decisions'].values() for x in arr)
+  guide['minutes']=max(1,round((len(re.sub('<[^>]+>','',guide['body']))+len(extra))/(380 if n==0 else 620)))
 longscenes={r.split('|')[0] for r in read('content/scenes.txt').splitlines() if r}
 data['seconds']={key:(6 if key in longscenes else 4) for key in data['demos']}
 if '--web' in sys.argv or '--hosted' in sys.argv:
@@ -74,7 +106,7 @@ if '--web' in sys.argv or '--hosted' in sys.argv:
     (out/path).parent.mkdir(exist_ok=True,parents=True)
     shutil.copyfile(ROOT/'src'/path,out/path)
     pack[field][key]=path.as_posix()
-template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/app.js'))
+template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/scenarios.js')+'\n'+read('src/app.js'))
 data['license']=read('src/LUCIDE-LICENSE.txt')
 (out/'index.tmp').write_text(template.replace('__DATA__',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')),encoding='utf8')
 (out/'index.tmp').replace(out/'index.html')
