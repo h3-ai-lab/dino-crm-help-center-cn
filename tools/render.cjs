@@ -8,6 +8,7 @@ fs.mkdirSync(dir,{recursive:true})
 if(process.env.TEXT_FONT)GlobalFonts.registerFromPath(process.env.TEXT_FONT,'HelpFont')
 const lines=name=>fs.readFileSync('content/i18n/'+name+'.txt','utf8').trim().split(/\r?\n/).map(r=>r.split('|'))
 const scenes=Object.fromEntries(fs.readFileSync('content/scenes.txt','utf8').trim().split(/\r?\n/).map(s=>s.split('|')).map(s=>[s[0],s]))
+for(const id of ['L-02','L-03'])scenes[id]=[id,'营销中心','落地页皮肤管理','新建皮肤','lp']
 const dictionary=new Map([...lines('video'),...lines('fields')].map(r=>[r[0],r[idx]])),captions={}
 if(idx)for(const r of lines('steps'))(captions[r[0]]??=[]).push(r[idx].split(':')[1])
 function tr(t){

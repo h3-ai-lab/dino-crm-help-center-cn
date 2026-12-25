@@ -24,7 +24,9 @@ function solve(i){
  const k=['y','n','u'].includes(st)?st:''
  const pick={y:tr('是'),n:tr('否'),u:tr('不确定')}[k]
  const action=k==='y'?yes:k==='n'?no:tr('先核对以下两种情况，再选择符合的一项。')
- const url='#case/'+i
+ const origin=location.hash.split('/')[1]?.split('?lp=')[1]
+ const fromLP=origin==='pay'||origin==='lead'
+ const url='#case/'+i+(fromLP?'?lp='+origin:'')
  const ended=branch==='done'
  main.innerHTML='<div class="slim solve"><div class="crumb"><a href="#help">'+tr('问题排查')+'</a> / <a href="#help/'+cat+'">'+cat+'</a></div><h1>'+title+'</h1><div class="trail">'+[tr('确认现象'),tr('处理建议'),tr('核对结果')].map((s,j)=>'<span class="'+(j<=(ended?2:k?1:0)?'lit':'')+'">'+(j+1)+'　'+s+'</span>').join('')+'</div><div class="panel pad">'+
  (!k?'<h2>'+question+'</h2><div class="choices"><a class="primary" href="'+url+'/y">'+tr('是')+'</a><a class="secondary" href="'+url+'/n">'+tr('否')+'</a><a class="secondary" href="'+url+'/u">'+tr('不确定')+'</a></div>':
@@ -35,7 +37,10 @@ function solve(i){
  (DB.notes[g]?.[0]===tr('待确认')?'<small>'+tr('相关规则仍待核实，先查看实际记录。')+'</small>':'')+
  '<div class="choices"><a href="'+url+'/'+k+'/done" class="primary" data-solved="'+i+'">'+tr('已解决')+'</a><button class="secondary" data-report="'+i+'" data-branch="'+k+'">'+tr('仍未解决，整理反馈')+'</button></div>')+
  '</div><div class="title"><h2>'+tr('对应操作指南')+'</h2></div><div class="panel">'+row(G[g])+'</div><div class="title"><h2>'+tr('其他相关问题')+'</h2></div><div class="panel">'+issues.filter(x=>x!==r&&x[0]===cat).slice(0,3).map(problemLink).join('')+'</div></div>'
- 
+ if(fromLP){
+   $('.crumb').insertAdjacentHTML('afterbegin','<a href="'+lpURL(origin)+'">← '+lpGoalName(origin)+'</a> / ')
+   if(lpStepIDs(origin).includes(g))$('.solve .row').href=lpArticle(g,origin)
+ }
 }
 function popup(title,body){
  dia.innerHTML='<div class="dialogtop"><h2>'+title+'</h2><button aria-label="'+tr('关闭')+'" data-close="1">'+icon('X')+'</button></div>'+body

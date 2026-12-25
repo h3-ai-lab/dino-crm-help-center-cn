@@ -171,3 +171,35 @@ CC本月目标|Monthly CC targets|CC 월 목표|เป้า CC เดือน�
 选中状态|Selection|선정 상태|การเลือก|Lựa chọn
 新建通用支付链接|New general link|새 공용 링크|สร้างลิงก์ทั่วไป|Tạo link chung
 新建|New|신규|สร้าง|Tạo
+新建皮肤|New theme|테마 만들기|สร้างธีม|Tạo giao diện
+基本配置|Basics|기본 설정|พื้นฐาน|Cơ bản
+注册配置|Registration|가입 설정|การสมัคร|Đăng ký
+前置图|Top image|상단 이미지|ภาพด้านบน|Ảnh trên
+后置图|Bottom image|하단 이미지|ภาพด้านล่าง|Ảnh dưới
+全页预览|Full preview|전체 미리보기|ดูทั้งหน้า|Xem toàn trang
+暂时保存|Save draft|임시 저장|บันทึกร่าง|Lưu nháp
+提交|Submit|제출|ส่ง|Gửi
+草稿|Draft|초안|ฉบับร่าง|Bản nháp
+手机号注册|Phone sign-up|휴대폰 가입|สมัครด้วยเบอร์โทร|Đăng ký bằng số điện thoại
+使用|On|사용|เปิด|Bật
+是否验证|Verification|인증 여부|การยืนยัน|Xác minh
+有验证|Verified sign-up|인증 사용|ต้องยืนยัน|Yêu cầu xác minh
+三方登录|Social login|간편 로그인|เข้าสู่ระบบโซเชียล|Đăng nhập mạng xã hội
+其他字段|Extra fields|추가 항목|ช่องเพิ่มเติม|Trường bổ sung
+新增字段|Add field|항목 추가|เพิ่มช่อง|Thêm trường
+获客落地页|Lead capture|리드 수집|เก็บรายชื่อ|Thu hút khách
+支付落地页|Checkout|결제|ชำระเงิน|Thanh toán
+后续交互页面|Next screen|다음 화면|หน้าถัดไป|Trang tiếp theo
+下载 App 弹窗|App download prompt|앱 다운로드 안내|หน้าต่างดาวน์โหลดแอป|Hộp thoại tải ứng dụng
+注册按钮文案|Button text|버튼 문구|ข้อความปุ่ม|Nhãn nút
+立即开始|Get started|시작하기|เริ่มเลย|Bắt đầu
+注册表单标题|Form title|양식 제목|ชื่อแบบฟอร์ม|Tiêu đề biểu mẫu
+周末体验课|Weekend class|주말 체험 수업|คลาสทดลองสุดสัปดาห์|Học thử cuối tuần
+图片描述|Image description|이미지 설명|คำอธิบายภาพ|Mô tả ảnh
+分享图片|Sharing image|공유 이미지|ภาพแชร์|Ảnh chia sẻ
+SEO 主标题|SEO title|SEO 제목|ชื่อ SEO|Tiêu đề SEO
+SEO 副标题|SEO description|SEO 부제|คำอธิบาย SEO|Mô tả SEO
+了解课程安排|Explore the schedule|수업 일정 확인|ดูตารางเรียน|Xem lịch học
+登录区样式和顺序|Login layout and order|로그인 구성 및 순서|รูปแบบและลำดับ|Bố cục đăng nhập
+表单优先|Form first|양식 우선|แบบฟอร์มก่อน|Biểu mẫu trước
+保存与提交|Save / submit|저장 및 제출|บันทึก / ส่ง|Lưu / gửi

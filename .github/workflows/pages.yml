@@ -24,7 +24,8 @@ jobs:
         run: |
           python3 build.py --web
           node tools/check-decisions.cjs
-          cat src/language.js src/learn.js src/player.js src/help.js src/scenarios.js src/app.js | node --check
+          node tools/check-landing.cjs
+          cat src/language.js src/learn.js src/player.js src/help.js src/scenarios.js src/landing.js src/app.js | node --check
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

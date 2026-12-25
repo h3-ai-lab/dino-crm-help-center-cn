@@ -8,7 +8,7 @@ def inline(t):
  t=html.escape(t)
  t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
  t=re.sub(r'`([^`]+)`',r'<code>\1</code>',t)
- return re.sub(r'(?<![A-Za-z0-9])([SGDOMAU]-\d\d)(?![A-Za-z0-9])',r'<a href="#g/\1">\1</a>',t)
+ return re.sub(r'(?<![A-Za-z0-9])([SGDOMAUL]-\d\d)(?![A-Za-z0-9])',r'<a href="#g/\1">\1</a>',t)
 def render(s):
  lines=s.splitlines();o=[];kind='';toc=[]
  for line in lines+['']:
@@ -32,7 +32,7 @@ def render(s):
   elif t.startswith('> '):o.append('<blockquote>'+inline(t[2:])+'</blockquote>')
   else:o.append('<p>'+inline(t)+'</p>')
  return ''.join(o),toc
-data={k:jsonfile('content/'+k+'.json') for k in ['demos','paths','releases','notes','aliases']}
+data={k:jsonfile('content/'+k+'.json') for k in ['demos','paths','releases','notes','aliases','landing']}
 data['icons']=jsonfile('src/icons.json')
 data['guides']={}
 for f in sorted((ROOT/'content/guides').glob('*.md')):
@@ -95,7 +95,15 @@ for n,pack in enumerate([data,*data['packs'].values()]):
   extra=' '.join(guide['practice'][:3])
   if key=='S-03':extra+=' '+ ' '.join(' '.join(x) for arr in pack['decisions'].values() for x in arr)
   guide['minutes']=max(1,round((len(re.sub('<[^>]+>','',guide['body']))+len(extra))/(380 if n==0 else 620)))
-longscenes={r.split('|')[0] for r in read('content/scenes.txt').splitlines() if r}
+longscenes={'L-02','L-03'}|{r.split('|')[0] for r in read('content/scenes.txt').splitlines() if r}
+lp=data['landing']
+for goal in ['lead','pay']:
+ plan=lp[goal]
+ assert len(plan['steps'])==6 and len(plan['check'])==5
+ assert all(set(row[1:])<=ids for row in plan['steps'])
+ assert all(data['issues'][n][0]=='渠道与投放' for n in plan['issues'])
+ assert all(k in pack['ui'] for pack in data['packs'].values() for k in plan['check']+[row[0] for row in plan['steps']])
+assert set(lp['films'])<=set(data['demos'])
 data['seconds']={key:(6 if key in longscenes else 4) for key in data['demos']}
 if '--web' in sys.argv or '--hosted' in sys.argv:
  # Load only the current movie on the hosted site. The default build stays portable.
@@ -106,7 +114,7 @@ if '--web' in sys.argv or '--hosted' in sys.argv:
     (out/path).parent.mkdir(exist_ok=True,parents=True)
     shutil.copyfile(ROOT/'src'/path,out/path)
     pack[field][key]=path.as_posix()
-template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/scenarios.js')+'\n'+read('src/app.js'))
+template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/scenarios.js')+'\n'+read('src/landing.js')+'\n'+read('src/app.js'))
 data['license']=read('src/LUCIDE-LICENSE.txt')
 (out/'index.tmp').write_text(template.replace('__DATA__',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')),encoding='utf8')
 (out/'index.tmp').replace(out/'index.html')

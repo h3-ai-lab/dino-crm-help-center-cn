@@ -100,8 +100,10 @@ module.exports=function({c,box,txt,btn,lbl,tr,ink,mut,purple,white,blue,bg,line,
     let a=id==='D-03'?(t<2?0:3):1
     return [x+a*w-6,y-6,w*(id==='D-03'?2:3)-2,133]
  }
+ const editor=require('./lp-scene.cjs')({box,txt,btn,ink,mut,purple,white,teal,light,line,tr})
  return function paintScene(row,i,t){
     const [id,module,section,tab,kind,filterText,colText,valText,positions]=row
+    if(kind==='lp'){header(module,section,tab);return editor(id,i,t)}
     const [a,b,d]=positions.split(',').map(Number)
     const filters=filterText.split(','),cols=colText.split(','),vals=valText.split(',')
     if(id==='M-11'&&i===2)return paintScene(require('fs').readFileSync('content/scenes.txt','utf8').split('\n').find(x=>x.startsWith('M-15|')).split('|'),0,t)

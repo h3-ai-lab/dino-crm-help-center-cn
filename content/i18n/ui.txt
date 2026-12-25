@@ -23,7 +23,7 @@
 切换明暗模式|Switch theme|테마 전환|สลับธีม|Đổi giao diện
 已切换推荐范围，CRM 权限不变|Recommendations updated. CRM access is unchanged.|추천만 변경됩니다. CRM 권한은 그대로입니다.|เปลี่ยนคำแนะนำแล้ว สิทธิ์ CRM คงเดิม|Đã đổi gợi ý. Quyền CRM không thay đổi.
 Dino CRM 帮助中心|Dino CRM Help Center|Dino CRM 도움말|ศูนย์ช่วยเหลือ Dino CRM|Trợ giúp Dino CRM
-多语言版 · V3.3|Multilingual · V3.3|다국어 · V3.3|หลายภาษา · V3.3|Đa ngôn ngữ · V3.3
+多语言版 · V3.4|Multilingual · V3.4|다국어 · V3.4|หลายภาษา · V3.4|Đa ngôn ngữ · V3.4
 搜索指南和问题|Search guides and issues|가이드 및 문제 검색|ค้นหาคู่มือและปัญหา|Tìm hướng dẫn và sự cố
 搜索操作、功能或遇到的问题|Search by task or issue|작업 또는 문제 검색|ค้นหางานหรือปัญหา|Tìm tác vụ hoặc sự cố
 搜索|Search|검색|ค้นหา|Tìm
@@ -231,3 +231,52 @@ Dino-帮助反馈.json|Dino-feedback.json|Dino-feedback.json|Dino-feedback.json|
 以下为判断建议。「下一步操作」按待外呼样本核对，其他阶段请以实际菜单为准。|Examples for leads awaiting a call. Available actions can vary by stage. These are suggestions.|발신 대기 사례를 바탕으로 한 제안입니다. 단계별 실제 메뉴를 확인하세요.|คำแนะนำอิงตัวอย่างรอโทร ตัวเลือกขึ้นอยู่กับขั้นตอนจริง|Gợi ý dựa trên khách chờ gọi. Tùy chọn thực tế phụ thuộc giai đoạn.
 看操作步骤|Read steps|절차 보기|ดูขั้นตอน|Xem các bước
 看全页示意|Watch demo|시연 보기|ดูตัวอย่าง|Xem video
+落地页|Landing Page|랜딩 페이지|หน้าแลนดิ้ง|Trang đích
+落地页实战指南|Landing page playbook|랜딩 페이지 실전 가이드|คู่มือหน้าแลนดิ้ง|Hướng dẫn trang đích
+从一条广告到一笔订单，按活动目标选择配置步骤和验收方法。|Choose a goal and follow your campaign from the first click to an order.|목표를 선택해 광고 클릭부터 주문까지 설정과 검증 방법을 확인하세요.|เลือกเป้าหมายแล้วดูวิธีตั้งค่าและตรวจตั้งแต่คลิกโฆษณาจนถึงคำสั่งซื้อ|Chọn mục tiêu và theo dõi chiến dịch từ lượt nhấp đến đơn hàng.
+我想获取线索|Capture leads|리드 수집|เก็บรายชื่อ|Thu hút khách
+我想直接收款|Sell directly|바로 판매|ขายโดยตรง|Bán trực tiếp
+获客落地页|Lead capture page|리드 수집 페이지|หน้าเก็บรายชื่อ|Trang thu hút khách
+支付落地页|Checkout page|결제 페이지|หน้าชำระเงิน|Trang thanh toán
+周末体验课|Weekend class|주말 체험 수업|คลาสสุดสัปดาห์|Lớp cuối tuần
+登记体验意向|Register interest|체험 신청|แจ้งความสนใจ|Đăng ký quan tâm
+选购体验包|Choose a package|상품 선택|เลือกแพ็กเกจ|Chọn gói
+课程排期咨询|Ask about dates|일정 문의|สอบถามตาราง|Hỏi lịch học
+查看商品与价格|View pricing|가격 보기|ดูราคา|Xem giá
+先让家长了解排期，再由销售联系|Invite inquiries before a sales call|일정을 문의한 뒤 상담 연결|ให้สอบถามตารางก่อนฝ่ายขายติดต่อ|Nhận yêu cầu trước khi tư vấn
+用获客页收集意向或引导下载。先约定谁接手，再决定哪些信息值得让用户填写。|Use a lead page for sign-ups or app downloads. Decide who will follow up before adding fields.|신청이나 앱 다운로드를 유도합니다. 후속 담당자를 정한 뒤 필요한 항목만 받으세요.|เก็บรายชื่อหรือชวนดาวน์โหลดแอป ระบุผู้ติดตามก่อนเลือกข้อมูลที่จะขอ|Dùng trang thu hút để đăng ký hoặc tải ứng dụng. Chốt người tiếp nhận trước khi thêm trường.
+看新增注册、接通和确认预约的人数|Track new sign-ups, people reached and bookings|신규 가입, 연결, 예약 인원 확인|ดูผู้สมัครใหม่ คนที่ติดต่อได้ และนัดที่ยืนยัน|Xem đăng ký mới, người kết nối và lịch đã chốt
+让家长按广告里的价格买到对应课包|Make the advertised package easy to buy|광고에서 본 가격으로 원하는 상품 구매|ให้ซื้อแพ็กเกจตรงกับราคาในโฆษณา|Để khách mua đúng gói và giá quảng cáo
+支付页展示渠道关联的全部 SKU。逐项核对商品与优惠，登录后再看一次实际报价。|Checkout lists every SKU linked to the channel. Check each offer and verify the price again after login.|채널에 연결된 모든 SKU가 표시됩니다. 상품별 혜택과 로그인 후 실제 가격을 대조하세요.|หน้าชำระเงินแสดงทุก SKU ที่ผูกกับช่องทาง ตรวจทุกข้อเสนอและราคาหลังเข้าสู่ระบบ|Trang thanh toán hiển thị mọi SKU của kênh. So từng ưu đãi và giá sau đăng nhập.
+看实付金额、结清用户和失败原因|Track paid amounts, unique payers and failure reasons|실결제액, 결제 인원과 실패 원인 확인|ดูยอดจ่ายจริง ผู้จ่ายและสาเหตุที่ไม่สำเร็จ|Xem số thực trả, người thanh toán và nguyên nhân lỗi
+开始配置|Start setup|설정 시작|เริ่มตั้งค่า|Bắt đầu thiết lập
+投放前检查|Pre-launch checklist|공개 전 점검|ตรวจก่อนปล่อย|Kiểm tra trước khi chạy
+操作路线|Workflow|작업 순서|ลำดับงาน|Quy trình
+确认获客目标|Define the sign-up goal|수집 목표 확인|ตั้งเป้าการสมัคร|Chốt mục tiêu thu hút
+搭建注册表单|Build the form|가입 양식 구성|สร้างแบบฟอร์ม|Tạo biểu mẫu
+准备素材和视频|Prepare images and video|이미지와 영상 준비|เตรียมภาพและวิดีโอ|Chuẩn bị ảnh và video
+关联渠道和页面|Connect page and channel|채널과 페이지 연결|เชื่อมหน้าและช่องทาง|Gắn trang với kênh
+验证最终入口|Verify the destination|최종 주소 확인|ตรวจปลายทาง|Kiểm tra đích đến
+追踪销售结果|Trace sales outcomes|영업 결과 추적|ติดตามผลการขาย|Theo dõi kết quả
+确认购买目标|Define the purchase|구매 목표 확인|กำหนดเป้าการซื้อ|Chốt mục tiêu bán
+核对商品与优惠|Review products and offers|상품과 혜택 확인|ตรวจสินค้าและข้อเสนอ|So sản phẩm và ưu đãi
+设置登录与素材|Set up login and creative|로그인과 소재 설정|ตั้งค่าล็อกอินและสื่อ|Cài đăng nhập và nội dung
+绑定支付页面|Connect checkout|결제 페이지 연결|เชื่อมหน้าชำระเงิน|Gắn trang thanh toán
+测试报价与跳转|Test prices and redirects|가격과 이동 확인|ทดสอบราคาและลิงก์|Thử giá và chuyển trang
+复查订单和失败原因|Review orders and failures|주문과 실패 원인 확인|ตรวจคำสั่งซื้อและสาเหตุ|Tra đơn và nguyên nhân lỗi
+广告承诺与注册后去向一致|The next screen matches the ad|가입 후 화면이 광고와 일치함|หน้าหลังสมัครตรงกับโฆษณา|Trang sau đăng ký đúng quảng cáo
+登录方式可用，额外字段有人接收|Login works and someone owns the extra answers|로그인이 되고 추가 응답 담당자가 있음|เข้าสู่ระบบได้และมีผู้รับข้อมูลเสริม|Đăng nhập được, có người xử lý câu trả lời bổ sung
+已确认模板、图片描述与分享预览|Theme, image descriptions and share preview checked|테마, 이미지 설명 및 공유 미리보기 확인|ตรวจธีม คำอธิบายภาพ และตัวอย่างแชร์แล้ว|Đã so mẫu, mô tả ảnh và xem trước chia sẻ
+测试页可用，最终物料指向正式地址|Test passed and the final ad uses the production URL|테스트 완료 후 최종 광고가 운영 주소를 사용함|หน้าทดสอบใช้ได้ สื่อจริงชี้ไปลิงก์จริง|Trang thử hoạt động, quảng cáo trỏ tới địa chỉ chính thức
+已约定销售接手人和复盘时间|Sales owner and review time agreed|후속 담당자와 검토 시간 확정|ตกลงผู้รับงานและเวลาทบทวนแล้ว|Đã chốt phụ trách và giờ đánh giá
+已逐项核对渠道关联的全部商品|All products linked to this channel reviewed|채널의 전체 상품 확인|ตรวจสินค้าทุกตัวที่ผูกกับช่องทาง|Đã so mọi sản phẩm của kênh
+币种、有效期和优惠条件正确|Currency, dates and offer terms verified|통화, 기간과 혜택 조건 확인|ตรวจสกุลเงิน วันที่ และเงื่อนไข|Đúng tiền tệ, hạn và điều kiện
+登录方式和手机验证符合支付页要求|Login and phone checks match checkout requirements|결제 로그인 및 휴대폰 인증 요건 확인|การเข้าสู่ระบบและยืนยันเบอร์ตรงตามเงื่อนไข|Đăng nhập và xác minh đáp ứng yêu cầu thanh toán
+登录后报价与物料一致，短链指向正式地址|Price matches after login and the short link goes to production|로그인 후 가격 일치 및 운영 주소 연결 확인|ราคาหลังเข้าสู่ระบบตรงกับสื่อ ลิงก์สั้นชี้ไปหน้าจริง|Giá sau đăng nhập khớp, liên kết rút gọn tới trang chính thức
+已确定按订单核实实付与失败原因的负责人|A named owner will check payments and failures by order|주문별 실결제와 실패 확인 담당자 지정|มีผู้ตรวจยอดและสาเหตุตามคำสั่งซื้อ|Có người tra số thực trả và lỗi theo đơn
+清单按目标保存在本机，仅供人工核对。|Saved by goal in this browser for manual review only.|목표별로 이 브라우저에 저장되는 수동 점검표입니다.|บันทึกตามเป้าหมายในเบราว์เซอร์นี้สำหรับตรวจเอง|Lưu theo mục tiêu trên trình duyệt này để tự kiểm tra.
+重新检查|Start over|다시 점검|ตรวจใหม่|Kiểm tra lại
+撤销重置|Undo reset|초기화 취소|เลิกทำการรีเซ็ต|Hoàn tác đặt lại
+落地页演示|Landing page demos|랜딩 페이지 시연|วิดีโอหน้าแลนดิ้ง|Video trang đích
+返回专题|Back to the playbook|가이드로 돌아가기|กลับหน้าคู่มือ|Về chuyên mục
+落地页专题|Landing pages|랜딩 페이지|หน้าแลนดิ้ง|Trang đích

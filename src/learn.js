@@ -49,7 +49,7 @@ document.addEventListener('click',e=>{
  if(d.print)window.print()
  if(d.show)showMine(d.show)
  if(d.export){
-  const data={version:'3.3',misses:state.noResult||0,feedback:Object.entries(state.feedback).map(([k,v])=>({item:G[k]?.title||issues[Number(k.split('-')[1])]?.[1]||tr('其他问题'),result:tr(v)}))}
+  const data={version:'3.4',misses:state.noResult||0,feedback:Object.entries(state.feedback).map(([k,v])=>({item:G[k]?.title||issues[Number(k.split('-')[1])]?.[1]||tr('其他问题'),result:tr(v)}))}
   let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=tr('Dino-帮助反馈.json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
  }
  if(d.vote){state.feedback[location.hash.split('/')[1]]=d.vote;save();document.querySelectorAll('[data-vote]').forEach(x=>x.classList.toggle('chosen',x===b));toast(tr('已记在本机，可从「我的记录」导出'))}
