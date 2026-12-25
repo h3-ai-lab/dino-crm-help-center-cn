@@ -1,3 +1,4 @@
+const releaseLink=id=>id==='G-00'?'#journey/0':id==='L-01'?'#lp':'#g/'+id
 
 function trailCard(p){
  const ids=p[3].split(' '),done=ids.filter(id=>state.done.includes(id)).length
@@ -13,7 +14,7 @@ function pathPage(i){
  main.innerHTML='<div class="slim"><div class="crumb"><a href="#learn">'+tr('学习中心')+'</a> / '+p[0]+'</div><h1>'+p[1]+'</h1><p class="desc">'+p[2]+'</p><div class="panel">'+ids.map((id,j)=>'<a class="row" href="#g/'+id+'/'+i+'"><span class="sym">'+(state.done.includes(id)?icon('Check'):j+1)+'</span><div><b>'+G[id].title+'</b><small>'+G[id].summary+'</small></div><em>'+(state.done.includes(id)?tr('已完成'):id===next?tr('下一篇'):tr('待学习'))+'</em></a>').join('')+'</div><div class="choices">'+(next?'<a class="primary" href="#g/'+next+'/'+i+'">'+tr('学习下一篇')+'</a>':'<b>'+tr('已完成本路径')+'</b>')+'<a class="secondary" href="#learn">'+tr('全部学习路径')+'</a></div></div>'
 }
 function logPage(){
- main.innerHTML='<div class="slim"><h1>'+tr('更新记录')+'</h1><p class="desc">'+tr('区分产品发布、验收进度和本帮助中心的更新。页面操作以测试站核对结果为准。')+'</p><div class="panel">'+DB.releases.map(([date,status,title,body,id])=>'<a class="row logrow" href="#g/'+id+'"><div><small>'+date+'　<strong>'+status+'</strong></small><b>'+title+'</b><p>'+body+'</p></div></a>').join('')+'</div><div class="title"><h2>'+tr('已确认的规则')+'</h2></div><div class="panel">'+['A-02','S-07'].map(id=>'<a href="#g/'+id+'" class="row"><div><b>'+G[id].title+'</b><p>'+DB.notes[id][1]+'</p></div></a>').join('')+'</div></div>'
+ main.innerHTML='<div class="slim"><h1>'+tr('更新记录')+'</h1><p class="desc">'+tr('区分产品发布、验收进度和本帮助中心的更新。页面操作以测试站核对结果为准。')+'</p><div class="panel">'+DB.releases.map(([date,status,title,body,id])=>'<a class="row logrow" href="'+releaseLink(id)+'"><div><small>'+date+'　<strong>'+status+'</strong></small><b>'+title+'</b><p>'+body+'</p></div></a>').join('')+'</div><div class="title"><h2>'+tr('已确认的规则')+'</h2></div><div class="panel">'+['A-02','S-07'].map(id=>'<a href="#g/'+id+'" class="row"><div><b>'+G[id].title+'</b><p>'+DB.notes[id][1]+'</p></div></a>').join('')+'</div></div>'
 }
 function mine(){
  const keys=Object.keys(state.feedback)
@@ -39,7 +40,7 @@ function enrich(d){
 }
 function extras(){
  let a=pathList()[0]
- main.insertAdjacentHTML('beforeend','<div class="dual"><section><div class="title"><h2>'+tr('推荐学习')+'</h2><a href="#learn">'+tr('学习中心')+'</a></div>'+trailCard(a)+'</section><section><div class="title"><h2>'+tr('最近更新')+'</h2><a href="#log">'+tr('全部更新')+'</a></div><div class="panel">'+DB.releases.slice(0,3).map(([dt,s,t,b,id])=>'<a class="row" href="#g/'+id+'"><div><small>'+dt+'　'+s+'</small><b>'+t+'</b></div></a>').join('')+'</div></section></div>')
+ main.insertAdjacentHTML('beforeend','<div class="dual"><section><div class="title"><h2>'+tr('推荐学习')+'</h2><a href="#learn">'+tr('学习中心')+'</a></div>'+trailCard(a)+'</section><section><div class="title"><h2>'+tr('最近更新')+'</h2><a href="#log">'+tr('全部更新')+'</a></div><div class="panel">'+DB.releases.slice(0,3).map(([dt,s,t,b,id])=>'<a class="row" href="'+releaseLink(id)+'"><div><small>'+dt+'　'+s+'</small><b>'+t+'</b></div></a>').join('')+'</div></section></div>')
 }
 document.addEventListener('click',e=>{
  let b=e.target.closest('button');if(!b)return
@@ -49,7 +50,7 @@ document.addEventListener('click',e=>{
  if(d.print)window.print()
  if(d.show)showMine(d.show)
  if(d.export){
-  const data={version:'3.4',misses:state.noResult||0,feedback:Object.entries(state.feedback).map(([k,v])=>({item:G[k]?.title||issues[Number(k.split('-')[1])]?.[1]||tr('其他问题'),result:tr(v)}))}
+  const data={version:'3.5',misses:state.noResult||0,feedback:Object.entries(state.feedback).map(([k,v])=>({item:G[k]?.title||issues[Number(k.split('-')[1])]?.[1]||tr('其他问题'),result:tr(v)}))}
   let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=tr('Dino-帮助反馈.json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
  }
  if(d.vote){state.feedback[location.hash.split('/')[1]]=d.vote;save();document.querySelectorAll('[data-vote]').forEach(x=>x.classList.toggle('chosen',x===b));toast(tr('已记在本机，可从「我的记录」导出'))}

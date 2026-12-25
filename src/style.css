@@ -251,3 +251,42 @@ article .practice,article .quicksteps,article #decide,article .next-guide{max-wi
 }
 @media(max-width:510px){.lp-films{grid-template-columns:1fr}.lp-goals svg{display:none}}
 @media print{.lp-art,.lp-actions,.lp-goals,.lp-films,.lp-topic button{display:none}.lp-columns{display:block}.lp-step,.lp-check{break-inside:avoid}}
+/* A family visits the weekend class campaign. */
+.heroIn .mission{font-size:16px;line-height:1.65;margin:12px 0 16px;max-width:35em;color:#295752}
+.heroIn .start-tour{display:inline-flex;gap:12px;padding:10px 18px;border-radius:11px;background:#095f53;color:#fff;font-weight:650;align-items:center}
+.heroIn .start-tour:hover{background:#06443b}
+.heroIn .start-tour + #search{margin:20px 0 10px}
+.journey{width:min(100%,1030px);margin:auto;overflow-wrap:anywhere}
+.journey-rail{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:22px 0 18px}
+.journey-rail a,.journey-pick button,.journey-focus h3,.journey-links a{display:flex;gap:10px;align-items:center}
+.journey-rail a,.journey-pick button{font-weight:600;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--white);font-size:15px}
+.journey-rail a{justify-content:center}
+.journey-rail b,.journey-pick b{background:var(--pale);color:var(--tea);border-radius:50%;width:26px;height:26px;flex:none;display:grid;place-items:center;font-size:14px}
+.journey-rail a[aria-current]{background:#096857;color:#fff}
+.journey-rail a[aria-current] b{background:#b5efda;color:#165547}
+.journey-rail a:hover,.journey-pick button:hover,.journey-pick button[aria-pressed=true]{border-color:var(--tea)}
+.journey-pick button[aria-pressed=true]{background:var(--pale);color:var(--tea)}
+.journey-focus{display:grid;grid-template-columns:1.05fr 1fr;overflow:hidden}
+.journey-focus>div{padding:clamp(20px,3vw,36px);min-width:0}
+.journey-focus small,.journey-answer b,.journey-focus h3 svg,.journey-links a{color:var(--tea)}
+.journey-focus h2{line-height:1.55;font-size:clamp(20px,2vw,24px);margin:10px 0 18px}
+.journey-pick button{text-align:left;width:100%;padding:12px 14px;margin:10px 0}
+.journey-answer:not(:empty){margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.journey-how{background:linear-gradient(145deg,var(--pale),var(--white))}
+.journey-focus p{margin:6px 0 20px}
+.journey-answer p{margin-bottom:0}
+.journey-links a{background:var(--white);font-size:15px;padding:11px 14px;border-radius:10px;margin-top:9px;font-weight:600;border:1px solid var(--line)}
+.journey-links a:hover{border-color:var(--tea)}
+.journey-links span{flex:1}
+.journey-bottom{margin:18px 0}
+@media(min-width:701px){.page .hero .heroIn{padding-top:36px;padding-bottom:34px}}
+@media(max-width:920px){.journey-rail{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:730px){
+ .journey-focus{display:block}
+ .journey-rail{gap:5px;margin:14px 0}
+ .journey-rail a{font-size:14px;gap:4px;padding:6px 3px}
+ .journey-rail b{font-size:12px;width:20px;height:20px}
+ .journey h1{font-size:25px}
+ .heroIn .mission{font-size:15px}
+ .journey-bottom .primary{padding:10px 14px}
+}

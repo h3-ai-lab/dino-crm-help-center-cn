@@ -32,7 +32,7 @@ def render(s):
   elif t.startswith('> '):o.append('<blockquote>'+inline(t[2:])+'</blockquote>')
   else:o.append('<p>'+inline(t)+'</p>')
  return ''.join(o),toc
-data={k:jsonfile('content/'+k+'.json') for k in ['demos','paths','releases','notes','aliases','landing']}
+data={k:jsonfile('content/'+k+'.json') for k in ['demos','paths','releases','notes','aliases','landing','intents']}
 data['icons']=jsonfile('src/icons.json')
 data['guides']={}
 for f in sorted((ROOT/'content/guides').glob('*.md')):
@@ -81,6 +81,16 @@ for n,pack in enumerate([data,*data['packs'].values()]):
   assert len(pair)==2 and all(pair)
   pack['decisions'][category].append(pair)
  assert [len(a) for a in pack['decisions'].values()]==[10,13,3]
+ pack['journey']=[]
+ for block in read('content/journey.txt').strip().split('\n\n'):
+  meta,*versions=block.splitlines()
+  first,second,answer=meta.split()
+  assert len(versions)==5 and {first,second}<=ids and answer in ('0','1')
+  fields=versions[n].split('|')
+  assert len(fields)==7 and all(fields)
+  if n:assert not re.search('[一-龥]',''.join(fields))
+  pack['journey'].append([[first,second],int(answer),*fields])
+ assert len(pack['journey'])==6
  pack['stories']=[]
  for line in read('content/stories.txt').splitlines():
   links,*translations=line.split('|')
@@ -96,6 +106,11 @@ for n,pack in enumerate([data,*data['packs'].values()]):
   if key=='S-03':extra+=' '+ ' '.join(' '.join(x) for arr in pack['decisions'].values() for x in arr)
   guide['minutes']=max(1,round((len(re.sub('<[^>]+>','',guide['body']))+len(extra))/(380 if n==0 else 620)))
 longscenes={'L-02','L-03'}|{r.split('|')[0] for r in read('content/scenes.txt').splitlines() if r}
+for key,pattern,*detail in data['intents']:
+ assert key in ids and pattern
+ if detail:
+  field,i=detail[0].split('-')
+  assert key=='S-03' and int(i)<len(data['decisions'][field])
 lp=data['landing']
 for goal in ['lead','pay']:
  plan=lp[goal]
@@ -114,7 +129,7 @@ if '--web' in sys.argv or '--hosted' in sys.argv:
     (out/path).parent.mkdir(exist_ok=True,parents=True)
     shutil.copyfile(ROOT/'src'/path,out/path)
     pack[field][key]=path.as_posix()
-template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/scenarios.js')+'\n'+read('src/landing.js')+'\n'+read('src/app.js'))
+template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/scenarios.js')+'\n'+read('src/landing.js')+'\n'+read('src/journey.js')+'\n'+read('src/app.js'))
 data['license']=read('src/LUCIDE-LICENSE.txt')
 (out/'index.tmp').write_text(template.replace('__DATA__',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')),encoding='utf8')
 (out/'index.tmp').replace(out/'index.html')

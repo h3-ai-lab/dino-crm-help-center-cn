@@ -23,7 +23,7 @@
 切换明暗模式|Switch theme|테마 전환|สลับธีม|Đổi giao diện
 已切换推荐范围，CRM 权限不变|Recommendations updated. CRM access is unchanged.|추천만 변경됩니다. CRM 권한은 그대로입니다.|เปลี่ยนคำแนะนำแล้ว สิทธิ์ CRM คงเดิม|Đã đổi gợi ý. Quyền CRM không thay đổi.
 Dino CRM 帮助中心|Dino CRM Help Center|Dino CRM 도움말|ศูนย์ช่วยเหลือ Dino CRM|Trợ giúp Dino CRM
-多语言版 · V3.4|Multilingual · V3.4|다국어 · V3.4|หลายภาษา · V3.4|Đa ngôn ngữ · V3.4
+多语言版 · V3.5|Multilingual · V3.5|다국어 · V3.5|หลายภาษา · V3.5|Đa ngôn ngữ · V3.5
 搜索指南和问题|Search guides and issues|가이드 및 문제 검색|ค้นหาคู่มือและปัญหา|Tìm hướng dẫn và sự cố
 搜索操作、功能或遇到的问题|Search by task or issue|작업 또는 문제 검색|ค้นหางานหรือปัญหา|Tìm tác vụ hoặc sự cố
 搜索|Search|검색|ค้นหา|Tìm
@@ -280,3 +280,19 @@ Dino-帮助反馈.json|Dino-feedback.json|Dino-feedback.json|Dino-feedback.json|
 落地页演示|Landing page demos|랜딩 페이지 시연|วิดีโอหน้าแลนดิ้ง|Video trang đích
 返回专题|Back to the playbook|가이드로 돌아가기|กลับหน้าคู่มือ|Về chuyên mục
 落地页专题|Landing pages|랜딩 페이지|หน้าแลนดิ้ง|Trang đích
+从一条线索到一笔成交|From first interest to a paid order|첫 문의부터 결제까지|จากผู้สนใจสู่การชำระเงิน|Từ khách tiềm năng đến đơn đã thanh toán
+查清客户从哪来、谁在跟进、有没有付款，再看客户在哪一步流失。|Use Dino CRM to trace the source, find the owner, verify payment and spot where customers drop off.|Dino CRM에서 고객 유입 경로와 담당자, 결제 여부, 이탈이 발생한 단계를 확인하세요.|ใช้ Dino CRM ตรวจที่มาของลูกค้า ผู้ดูแล การชำระเงิน และจุดที่ลูกค้าหลุดไป|Dùng Dino CRM để biết khách đến từ đâu, ai phụ trách, đã thanh toán chưa và thường dừng ở bước nào.
+跟一位家长走一遍|Follow one family’s story|한 가족의 사례 따라가기|ลองทำตามเรื่องของครอบครัวหนึ่ง|Theo hành trình một gia đình
+业务体验|Guided example|업무 체험|ลองใช้งาน|Tình huống thực hành
+周末体验课 · 虚构案例|Weekend class · Fictional example|주말 체험 수업 · 가상 사례|คลาสวันหยุด · ตัวอย่างสมมติ|Lớp cuối tuần · Ví dụ giả định
+在 CRM 里怎么做|Steps in CRM|CRM에서 실행하기|วิธีทำใน CRM|Cách làm trong CRM
+这样做的好处|Why it helps|이렇게 하는 이유|ประโยชน์|Lợi ích
+建议先试另一个选项|Try the other option first|다른 선택지를 먼저 확인하세요|ลองอีกตัวเลือกก่อน|Hãy thử lựa chọn còn lại trước
+这一步选对了|That fits the situation|이 상황에 적합합니다|เหมาะกับสถานการณ์นี้|Phù hợp với tình huống này
+下一幕|Next|다음|ถัดไป|Tiếp
+再走一遍|Start again|처음부터|เริ่มอีกครั้ง|Xem lại
+回到案例|Back to the example|사례로 돌아가기|กลับไปที่ตัวอย่าง|Quay lại ví dụ
+先看建议|Show recommendation|추천 보기|ดูคำแนะนำ|Xem gợi ý
+查看具体操作|Open the guide|자세한 절차|ดูวิธีทำ|Xem hướng dẫn
+试试另一个场景|Explore other scenarios|다른 사례 보기|ดูสถานการณ์อื่น|Xem tình huống khác
+查看全部角色的结果|Show results for all roles|전체 역할 결과 보기|ดูผลทุกบทบาท|Xem kết quả cho mọi vai trò

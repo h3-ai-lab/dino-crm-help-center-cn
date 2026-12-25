@@ -16,7 +16,7 @@ function practice(d,video){
  const [situation,advice,proof,next]=d.practice
  return '<section class="practice"><small>'+tr('实战示例')+'</small>'+(situation?'<h3>'+esc(situation)+'</h3>':'')+'<p>'+esc(advice)+'</p>'+
  (proof?'<div class="outcome">'+icon('CheckCheck',18)+'<span><b>'+tr('如何判断做对了')+'</b>　'+esc(proof)+'</span></div>':'')+
- '</section><div class="quicksteps">'+(d.id==='S-03'?'<button data-goto="decide">'+tr('跟进怎么选')+'</button>':'')+'<button data-goto="h1">'+tr('看操作步骤')+'</button>'+
+ '</section><div class="quicksteps">'+(d.id==='S-03'?'<button data-goto="decide">'+tr('跟进怎么选')+'</button>':'')+'<button data-goto="'+(d.id==='S-03'&&d.toc.length>1?'h2':'h1')+'">'+tr('看操作步骤')+'</button>'+
  (video?'<button data-goto="guide-movie">'+icon('CirclePlay',17)+' '+tr('看全页示意')+'</button>':'')+'</div>'
 }
 function followup(){
@@ -44,8 +44,11 @@ function caseLink(d,q){
    if(score)hits.push({score,link:'/'+key+'-'+index})
   })
  }
- if(hits.length)return hits.sort((a,b)=>b.score-a.score)[0].link
- return ''
+ const best=hits.sort((a,b)=>b.score-a.score)[0]
+ if(best?.score>=7)return best.link
+ const suggestion=suggested(q)
+ if(suggestion?.[2])return '/'+suggestion[2]
+ return best?.link||''
 }
 function decisionFocus(){
  const match=location.hash.match(/^#g\/S-03\/(action|stage|intent)-(\d+)$/)
