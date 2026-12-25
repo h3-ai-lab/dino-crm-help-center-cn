@@ -1,0 +1,39 @@
+"""Rebuild, check links and decode every frame in the shipped videos."""
+from pathlib import Path
+import base64
+import json
+import os
+import re
+import subprocess
+import sys
+
+root = Path(__file__).resolve().parents[1]
+os.chdir(root)
+subprocess.run([sys.executable, "build.py"], check=True)
+page = Path("dist/index.html").read_text(encoding="utf8")
+scripts = re.findall(r"<script>(.*?)</script>", page, re.S)
+assert len(scripts) == 2
+subprocess.run(["node", "--check"], input="\n".join(scripts), text=True, check=True)
+data = json.loads(scripts[0].removeprefix("const DB=").removesuffix(";"))
+assert len(set(row[1] for row in data["issues"])) == len(data["issues"])
+assert all(all(s.strip() for s in row) for row in data["issues"])
+assert all(len(p[3].split()) == len(set(p[3].split())) for p in data["paths"])
+assert all(d["title"] and d["summary"] and "<li>" in d["body"] for d in data["guides"].values())
+missing = set(data["guides"]) - {row[3] for row in data["issues"]}
+assert not missing, f"Guides without troubleshooting entries: {sorted(missing)}"
+ffmpeg = os.environ.get("FFMPEG", "ffmpeg")
+total = 0
+for key, steps in data["demos"].items():
+    movie = base64.b64decode(data["movies"][key].split(",")[1], validate=True)
+    assert movie == Path(f"src/media/{key}.mp4").read_bytes()
+    assert base64.b64decode(data["posters"][key].split(",")[1]).startswith(b"\xff\xd8")
+    result = subprocess.run([ffmpeg, "-v", "error", "-xerror", "-progress", "pipe:1",
+                             "-i", "pipe:0", "-map", "0:v:0", "-f", "null", "-"],
+                            input=movie, capture_output=True)
+    assert not result.returncode, result.stderr
+    stats = dict(line.split("=", 1) for line in result.stdout.decode().splitlines() if "=" in line)
+    assert int(stats["frame"]) == len(steps) * 60, (key, stats)
+    assert abs(int(stats["out_time_us"]) / 1000000 - len(steps)*4) < .1, (key, stats)
+    total += len(steps)
+    print(key, len(steps), "steps", stats["frame"], "frames")
+print("All checks passed.", total, "steps,", 4*total, "seconds")

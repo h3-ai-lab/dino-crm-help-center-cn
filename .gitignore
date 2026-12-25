@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+__pycache__/
+dist/*.tmp
+
+# Keep hosting provider metadata out of the GitHub copy
+.openai/
