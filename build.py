@@ -32,7 +32,11 @@ def render(s):
   elif t.startswith('> '):o.append('<blockquote>'+inline(t[2:])+'</blockquote>')
   else:o.append('<p>'+inline(t)+'</p>')
  return ''.join(o),toc
-data={k:jsonfile('content/'+k+'.json') for k in ['demos','paths','releases','notes','aliases','landing','intents']}
+data={k:jsonfile('content/'+k+'.json') for k in ['demos','paths','releases','notes','aliases','landing','intents','feedback']}
+assert set(data['feedback'])=={'zh','en','ko','th','vi'}
+assert len(set(data['feedback'].values()))==5
+for form in data['feedback'].values():
+ assert re.fullmatch(r'https://qjphu5vphyf4[.]jp[.]larksuite[.]com/share/base/shr[a-zA-Z0-9]+',form)
 data['icons']=jsonfile('src/icons.json')
 data['guides']={}
 for f in sorted((ROOT/'content/guides').glob('*.md')):
@@ -129,7 +133,7 @@ if '--web' in sys.argv or '--hosted' in sys.argv:
     (out/path).parent.mkdir(exist_ok=True,parents=True)
     shutil.copyfile(ROOT/'src'/path,out/path)
     pack[field][key]=path.as_posix()
-template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/help.js')+'\n'+read('src/scenarios.js')+'\n'+read('src/landing.js')+'\n'+read('src/journey.js')+'\n'+read('src/app.js'))
+template=read('src/base.html').replace('__STYLE__',read('src/style.css')).replace('__ART__',read('src/island.svg')).replace('__APP__',read('src/language.js')+'\n'+read('src/learn.js')+'\n'+read('src/player.js')+'\n'+read('src/feedback.js')+'\n'+read('src/help.js')+'\n'+read('src/scenarios.js')+'\n'+read('src/landing.js')+'\n'+read('src/journey.js')+'\n'+read('src/app.js'))
 data['license']=read('src/LUCIDE-LICENSE.txt')
 (out/'index.tmp').write_text(template.replace('__DATA__',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')),encoding='utf8')
 (out/'index.tmp').replace(out/'index.html')

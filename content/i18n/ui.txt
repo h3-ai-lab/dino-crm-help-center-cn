@@ -23,7 +23,7 @@
 切换明暗模式|Switch theme|테마 전환|สลับธีม|Đổi giao diện
 已切换推荐范围，CRM 权限不变|Recommendations updated. CRM access is unchanged.|추천만 변경됩니다. CRM 권한은 그대로입니다.|เปลี่ยนคำแนะนำแล้ว สิทธิ์ CRM คงเดิม|Đã đổi gợi ý. Quyền CRM không thay đổi.
 Dino CRM 帮助中心|Dino CRM Help Center|Dino CRM 도움말|ศูนย์ช่วยเหลือ Dino CRM|Trợ giúp Dino CRM
-多语言版 · V3.5|Multilingual · V3.5|다국어 · V3.5|หลายภาษา · V3.5|Đa ngôn ngữ · V3.5
+多语言版 · V3.6|Multilingual · V3.6|다국어 · V3.6|หลายภาษา · V3.6|Đa ngôn ngữ · V3.6
 搜索指南和问题|Search guides and issues|가이드 및 문제 검색|ค้นหาคู่มือและปัญหา|Tìm hướng dẫn và sự cố
 搜索操作、功能或遇到的问题|Search by task or issue|작업 또는 문제 검색|ค้นหางานหรือปัญหา|Tìm tác vụ hoặc sự cố
 搜索|Search|검색|ค้นหา|Tìm
@@ -296,3 +296,39 @@ Dino-帮助反馈.json|Dino-feedback.json|Dino-feedback.json|Dino-feedback.json|
 查看具体操作|Open the guide|자세한 절차|ดูวิธีทำ|Xem hướng dẫn
 试试另一个场景|Explore other scenarios|다른 사례 보기|ดูสถานการณ์อื่น|Xem tình huống khác
 查看全部角色的结果|Show results for all roles|전체 역할 결과 보기|ดูผลทุกบทบาท|Xem kết quả cho mọi vai trò
+反馈问题|Send feedback|의견 보내기|ส่งความคิดเห็น|Gửi phản hồi
+向手册团队提问|Ask the help team|도움말 팀에 문의하기|สอบถามทีมคู่มือ|Hỏi nhóm phụ trách hướng dẫn
+在 Lark 中描述遇到的问题，提交后由手册团队接收。|Describe the problem in Lark. The help team receives it when you submit.|Lark에서 문제를 작성하고 제출하면 도움말 팀이 확인합니다.|อธิบายปัญหาใน Lark เมื่อกดส่ง ทีมคู่มือจะได้รับข้อมูล|Mô tả vấn đề trên Lark. Nhóm phụ trách sẽ nhận được khi bạn gửi.
+仍未解决，反馈问题|Still stuck? Send feedback|아직 해결되지 않음 · 의견 보내기|ยังไม่สำเร็จ ส่งความคิดเห็น|Chưa giải quyết được? Gửi phản hồi
+反馈这段演示|Report a video issue|시연 영상에 의견 보내기|แจ้งปัญหาวิดีโอ|Báo vấn đề về video
+反馈搜索结果|Give feedback on results|검색 결과에 의견 보내기|แจ้งปัญหาผลการค้นหา|Góp ý về kết quả
+没找到答案？|Still looking for an answer?|답을 찾지 못하셨나요?|ยังไม่พบคำตอบใช่ไหม|Chưa tìm thấy câu trả lời?
+提交未收录的问题|Suggest a missing topic|없는 주제 요청하기|เสนอหัวข้อที่ยังไม่มี|Đề xuất chủ đề còn thiếu
+去 Lark 填写|Continue to Lark|Lark에서 작성하기|กรอกใน Lark|Điền trên Lark
+仅限公司账号，需登录。请在 Lark 中点击提交，看到成功提示才算送达。|Sign in with your work account. Click Submit in Lark and wait for confirmation.|회사 계정으로 로그인하세요. Lark에서 제출을 누르고 완료 메시지를 확인해 주세요.|ลงชื่อเข้าใช้ด้วยบัญชีบริษัท กดส่งใน Lark แล้วรอข้อความยืนยัน|Đăng nhập bằng tài khoản công ty. Nhấn Gửi trong Lark và chờ xác nhận.
+请勿填写姓名、电话、密码、客户资料或支付凭证。|Leave out names, phone numbers, passwords, customer data and payment details.|이름, 전화번호, 비밀번호, 고객 정보, 결제 증빙은 입력하지 마세요.|โปรดงดระบุชื่อ เบอร์โทร รหัสผ่าน ข้อมูลลูกค้า หรือหลักฐานการชำระเงิน|Không nhập tên, số điện thoại, mật khẩu, dữ liệu khách hàng hoặc chứng từ thanh toán.
+表单将带上|Included with the form|양식에 포함되는 정보|ข้อมูลที่แนบกับแบบฟอร์ม|Thông tin kèm theo
+离线或打不开 Lark？|Offline or unable to open Lark?|오프라인이거나 Lark를 열 수 없나요?|ออฟไลน์หรือเปิด Lark ไม่ได้ใช่ไหม|Ngoại tuyến hoặc không mở được Lark?
+可编辑并复制给负责同事。这里只复制，不会提交。|Edit and copy the draft to share with a colleague. Copying does not submit it.|수정하고 복사해서 담당자에게 전달하세요. 복사만으로는 제출되지 않습니다.|แก้ไขแล้วคัดลอกให้ผู้รับผิดชอบ การคัดลอกจะไม่ส่งข้อมูล|Chỉnh sửa rồi sao chép để gửi cho người phụ trách. Sao chép sẽ không gửi phản hồi.
+搜索词不会自动发送。可复制后在表单中粘贴并修改。|Search terms stay here. You can copy, paste and edit them in the form.|검색어는 자동 전송되지 않습니다. 복사 후 양식에 붙여넣고 수정할 수 있습니다.|คำค้นจะไม่ถูกส่งโดยอัตโนมัติ คุณคัดลอกไปวางและแก้ไขในแบบฟอร์มได้|Từ khóa không tự động được gửi. Bạn có thể sao chép, dán và sửa trong biểu mẫu.
+复制搜索词|Copy search terms|검색어 복사|คัดลอกคำค้น|Sao chép từ khóa
+请在表单中重新描述问题，省略个人信息。|Describe the issue in the form without personal details.|개인 정보를 빼고 양식에 문제를 다시 작성해 주세요.|อธิบายปัญหาใหม่ในแบบฟอร์มโดยไม่ใส่ข้อมูลส่วนตัว|Hãy mô tả lại vấn đề trong biểu mẫu và bỏ thông tin cá nhân.
+已复制，粘贴到 Lark 后再提交。|Copied. Paste into Lark, then submit.|복사했습니다. Lark에 붙여넣고 제출하세요.|คัดลอกแล้ว วางใน Lark แล้วกดส่ง|Đã sao chép. Dán vào Lark rồi gửi.
+主动提问|Question|문의|คำถาม|Đặt câu hỏi
+搜索无结果|No search results|검색 결과 없음|ไม่พบผลการค้นหา|Không có kết quả
+指南纠错|Incorrect steps|잘못된 단계|ขั้นตอนไม่ถูกต้อง|Các bước chưa đúng
+指南补充|Missing details|내용 보완|รายละเอียดไม่ครบ|Thiếu chi tiết
+视频反馈|Video feedback|영상 의견|ความคิดเห็นเกี่ยวกับวิดีโอ|Phản hồi về video
+排查未解决|Troubleshooting failed|미해결 문제|ยังแก้ปัญหาไม่ได้|Vẫn còn sự cố
+搜索建议|Search feedback|검색 의견|ข้อเสนอแนะการค้นหา|Góp ý tìm kiếm
+解决反馈|What worked|해결 의견|วิธีที่ได้ผล|Cách đã hiệu quả
+分享解决方法|Share what worked|해결 방법 공유|แบ่งปันวิธีแก้ไข|Chia sẻ cách khắc phục
+再提一个问题|Ask another question|다른 질문하기|ถามคำถามอื่น|Đặt câu hỏi khác
+第几步、哪个按钮和你看到的不一样？|Which step or button looks different for you?|어떤 단계나 버튼이 화면과 다른가요?|ขั้นตอนหรือปุ่มใดต่างจากที่คุณเห็น|Bước hoặc nút nào khác với màn hình của bạn?
+你还需要了解哪些信息？|What information is missing?|어떤 정보가 더 필요한가요?|คุณอยากทราบอะไรเพิ่มเติม|Bạn cần thêm thông tin gì?
+从哪个画面开始跟不上？我们会附上当前播放时间。|Where did the demo become unclear? We’ll include the current playback time.|어느 장면부터 어려웠나요? 현재 재생 시간이 포함됩니다.|คุณเริ่มตามไม่ทันตรงไหน เราจะแนบเวลาเล่นปัจจุบัน|Bạn gặp khó khăn từ cảnh nào? Thời điểm phát hiện tại sẽ được đính kèm.
+你试过哪些办法？最后看到了什么？|What did you try and what happened next?|무엇을 시도했고 어떤 결과가 나왔나요?|คุณลองทำอะไรแล้ว และเกิดอะไรขึ้น|Bạn đã thử những cách nào và kết quả ra sao?
+你想查什么？希望找到什么答案？|What did you search for and what did you expect to find?|무엇을 검색했고 어떤 답을 기대하셨나요?|คุณค้นหาอะไรและอยากเจอคำตอบแบบไหน|Bạn tìm gì và mong nhận được câu trả lời nào?
+哪个步骤帮你解决了问题？|Which step helped you solve the problem?|어떤 단계가 문제 해결에 도움이 되었나요?|ขั้นตอนใดช่วยแก้ปัญหาได้|Bước nào giúp bạn giải quyết vấn đề?
+你想完成什么，卡在哪一步？|What are you trying to do and where did you get stuck?|무엇을 하다가 어느 단계에서 막혔나요?|คุณต้องการทำอะไรและติดขัดที่ขั้นตอนไหน|Bạn muốn làm gì và gặp khó khăn ở bước nào?
+以下仅为本机记录，不代表已提交。|These are local records, not submission receipts.|이 기기의 기록이며 제출 여부를 나타내지 않습니다.|นี่คือบันทึกในเครื่อง ไม่ใช่หลักฐานการส่ง|Đây là lịch sử trên thiết bị, không xác nhận việc gửi.

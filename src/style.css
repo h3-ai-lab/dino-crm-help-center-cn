@@ -290,3 +290,44 @@ article .practice,article .quicksteps,article #decide,article .next-guide{max-wi
  .heroIn .mission{font-size:15px}
  .journey-bottom .primary{padding:10px 14px}
 }
+
+/* Feedback stays in the task, with a separate online handoff and local fallback. */
+.fb-link,.fb-movie{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--tea);font-size:14px;font-weight:600;line-height:1.45;min-height:36px;max-width:100%}
+.fb-link:hover,.fb-movie:hover{text-decoration:underline}
+.fb-ask{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:16px 0}
+.fb-ask h1{flex:1 0 46%}
+.fb-movie{display:flex;margin:8px 0 0 auto}
+.fb-page{max-width:620px}
+.fb-page .fb-panel{background:var(--white);border:1px solid var(--line);padding:24px;border-radius:18px;margin-top:22px}
+.fb-panel{font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.fb-panel h3{font-size:17px;line-height:1.5;margin:14px 0}
+.fb-page h3{margin-top:0}
+.fb-context{padding:15px 17px;background:var(--pale);border-radius:13px;margin-bottom:14px}
+.fb-context b{display:block;margin:4px 0}
+.fb-context small:first-child{color:var(--tea);font-weight:600}
+.fb-panel p{color:var(--ink);margin:8px 0 4px}
+.fb-panel .primary{width:100%;margin:16px 0;min-height:46px}
+.fb-panel summary{color:var(--tea);cursor:pointer;padding:7px 0}
+.fb-panel details{border-top:1px solid var(--line);padding-top:5px}
+.fb-panel textarea{margin:10px 0 5px}
+.fb-term{border-bottom:1px solid var(--line);margin-bottom:13px;padding-bottom:12px}
+.fb-term div{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:6px}
+.fb-term input{min-width:100px;flex:1;border-radius:7px;background:var(--bg);border:1px solid var(--line);padding:6px 9px;font-size:16px}
+.fb-term [role=status]{color:var(--tea)}
+.fb-line{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;margin-top:12px}
+.fb-line b{font-size:15px}
+.fb-line .fb-link{flex-shrink:1}
+.fb-record{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.fb-record span{flex:1 1 50%}
+dialog:has(.fb-panel){max-height:90vh;max-height:90dvh;overscroll-behavior:contain}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:520px){
+ dialog:has(.fb-panel),.fb-page .fb-panel{padding:17px}
+ .fb-panel h3{font-size:16px;margin:10px 0}
+ .fb-context{padding:12px}
+ .fb-panel textarea{font-size:16px}
+ .fb-ask{margin-top:0}
+ .fb-ask h1{flex-basis:auto}
+ .fb-record span{flex-basis:100%}
+}
+@media print{.fb-link,.fb-movie,.fb-line,.fb-panel,.fb-ask button{display:none}}

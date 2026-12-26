@@ -1,8 +1,16 @@
-# Dino CRM 帮助中心 · 多语言独立版 3.5
+# Dino CRM 帮助中心 · 多语言独立版 3.6
 
 [打开帮助中心](https://h3-ai-lab.github.io/dino-crm-help-center-cn/) · [English](https://h3-ai-lab.github.io/dino-crm-help-center-cn/?lang=en) · [한국어](https://h3-ai-lab.github.io/dino-crm-help-center-cn/?lang=ko) · [ภาษาไทย](https://h3-ai-lab.github.io/dino-crm-help-center-cn/?lang=th) · [Tiếng Việt](https://h3-ai-lab.github.io/dino-crm-help-center-cn/?lang=vi)
 
 离线使用时，运行 `python3 build.py`，再打开 `offline/index.html` 即可使用。这个文件内嵌全部样式、图标、搜索数据、视频和封面，可以离线阅读。需要稳定的书签和学习进度时，请固定使用同一浏览器和网址。
+
+## 收集反馈
+
+[向手册团队提问](https://h3-ai-lab.github.io/dino-crm-help-center-cn/?lang=zh#feedback) 或直接在搜索结果、指南、视频、问题排查中反馈。手册展示将带入的信息，用户在新标签页登录公司 Lark 账号，填写问题并点击提交，以 Lark 的成功提示为准。只打开表单、复制提纲、标记已解决或评价文章都不会向收件箱提交记录。离线可复制提纲，恢复联网后再填写表单。
+
+五种语言的表单共用一个内部收件箱。链接自动带上入口、内容、语言、手册中选择的浏览角色和版本。视频包含时间与章节，排查包含所选分支。这些信息仅供定位，不用作身份或权限凭据。搜索词须自行检查、复制和粘贴。请勿提交客户资料、账号凭证、内部链接或支付信息。
+
+公开代码中的 `content/feedback.json` 只存表单填写链接。使用组织内登录和提交权限，不向网页提供收件箱地址、记录或写入密钥。修改链接或问题标题后，用 `python3 build.py --web` 和 `node tools/check-feedback.cjs` 核对五语参数，并在内部表单确认问题、入口和上下文正确落表。反馈只供后续人工整理，网站不会自动发布填表内容。
 
 ## 内容范围
 
@@ -46,7 +54,7 @@
 5. 可选运行 `python3 tools/check.py`。需要 Node.js 及 FFmpeg。会重新构建，检查脚本语法、指南引用、问题覆盖、封面和成品视频的帧数与时长。可用环境变量 FFMPEG 指定可执行文件。
 6. 修改视频时先同步更新 `tools/render.cjs` 和分步文案。可选用 Node.js 20+、@napi-rs/canvas 0.1.100 和支持 libx264 的 FFmpeg，在本目录执行 `node tools/render.cjs S-03` 重制指定视频和封面。环境变量 PF 可指向本机可用的中文字体文件。每步 4 或 6 秒，画面 1600×960。重新构建，人工检查每步目标、底部文案与最后一帧。
 
-收藏、记录、角色和反馈使用本站点的浏览器本地存储。清除站点数据会清除记录，离线文件与线上网址各自独立。排查提纲由本人自行复制，反馈导出仅包含条目、状态和未命中次数。请勿添加客户身份资料、凭证或内部访问链接。图标授权见 `src/LUCIDE-LICENSE.txt`。
+收藏、记录、角色和本机评价使用本站点的浏览器本地存储。清除站点数据会清除记录，离线文件与线上网址各自独立。排查提纲由本人自行复制，反馈导出仅包含条目、状态和未命中次数。请勿添加客户身份资料、凭证或内部访问链接。图标授权见 `src/LUCIDE-LICENSE.txt`。
 
 ## 多语言与网站部署
 
